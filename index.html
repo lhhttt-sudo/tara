@@ -256,7 +256,7 @@ body.sheet-open{overflow:hidden}
 .sheet-footer{padding:8px 12px calc(8px + var(--safe-bottom));border-top:1px solid var(--line)}
 .sticker-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .sticker-option{display:flex;flex-direction:column;align-items:center;gap:5px;padding:0 0 4px;font-size:13px;border:0;border-bottom:1px solid transparent;border-radius:0;background:none}
-.sticker-option img{width:100%;display:block;aspect-ratio:1;object-fit:cover;border-radius:4px 9px 6px 3px}
+.sticker-option img{width:100%;display:block;aspect-ratio:1;object-fit:contain;background:var(--soft);border-radius:4px 9px 6px 3px}
 .sticker-option[aria-pressed=true]{border-color:var(--primary)}
 .sticker-option[aria-pressed=true] span,#remove-sticker[aria-pressed=true]{text-decoration:underline;text-underline-offset:3px;font-weight:700}
 .album-row{display:flex;gap:8px;align-items:center}
@@ -2798,9 +2798,10 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const LOCAL_MATERIALS = null;
 const ACTION_PAIRS = null;
 const RELEASE_ARTWORK = null;
+const USER_STICKERS = null;
 const SCENES = null;
 const {stickers:privateArtwork=[],envelope:ENVELOPE_PHOTO='',wax:ENVELOPE_WAX=''}=LOCAL_MATERIALS||{};
-const STICKERS=[...privateArtwork,...(RELEASE_ARTWORK?.stickers||[])];
+const STICKERS=[...privateArtwork,...(RELEASE_ARTWORK?.stickers||[]),...(USER_STICKERS||[])].filter((item,index,all)=>all.findIndex(other=>other.id===item.id)===index);
 const findSticker=id=>STICKERS.find(s=>s.id===id)||null;
 const defaultSticker=findSticker('cat')?.id||findSticker('lamp')?.id||'';
 let draft={from:'',to:'',wish:'',skill:defaultSticker==='cat'&&FORMAL_SKILLS?'tara-first-internship':SKILLS[0].id,egg:'',sticker:defaultSticker};
@@ -2892,7 +2893,7 @@ function openStickerPicker(side){
  $('#sticker-error').textContent='';
  $('#album-note').textContent=ARTWORK_NOTE;
  $('#album-sticker').disabled=false;
- $('#sticker-options').innerHTML=STICKERS.map(st=>`<button type="button" class="sticker-option" data-sticker="${st.id}" aria-pressed="${!local&&current===st.id}" aria-label="${esc(st.label)}"><img src="${st.src}" alt=""></button>`).join('');
+ $('#sticker-options').innerHTML=STICKERS.map(st=>`<button type="button" class="sticker-option" data-sticker="${st.id}" aria-pressed="${!local&&current===st.id}" aria-label="${esc(st.label)}"><img src="${st.src}" alt="" loading="lazy" decoding="async"></button>`).join('');
  $('#remove-sticker').setAttribute('aria-pressed',String(!local&&!current));
  picker={side};
  $('[data-pick-sticker="'+side+'"]').focus({preventScroll:true});
