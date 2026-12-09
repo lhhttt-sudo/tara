@@ -9,9 +9,15 @@ const manifest = JSON.parse(fs.readFileSync(path.join(__dirname, 'materials.json
 const release = require('./release-artwork.json');
 const scenes = require('./scenes.json');
 const skills = require('./skill-catalog.json');
+const thumbs = require('./sticker-thumbnails.json');
 const textOnly=process.argv.includes('--text-only');
-const userStickers=textOnly?[]:require('./user-stickers.json');
-if(!Array.isArray(userStickers)||new Set(userStickers.map(s=>s.id)).size!==userStickers.length||userStickers.some(s=>!/^data:image\/webp;base64,[A-Za-z0-9+/]+=*$/.test(s.src)))throw Error('Invalid supplied sticker catalog');
+const stickers=textOnly?[]:require('./user-stickers.json');
+if(new Set(stickers.map(item=>item.id)).size!==stickers.length||
+ stickers.some(item=>!/^data:image\/webp;base64,[A-Za-z0-9+/]+=*$/.test(item.src)))throw Error('Invalid published sticker catalog');
+function withThumbnail(item){
+  if(!/^data:image\/webp;base64,[A-Za-z0-9+/]+=*$/.test(thumbs[item.id]||''))throw Error('Missing thumbnail for '+item.id);
+  return {...item,thumb:thumbs[item.id]};
+}
 const entries = [...manifest.teamFolder.filter(entry=>entry.role==='sticker'), ...manifest.addOns, ...release.stickers];
 const pairs = Object.fromEntries(entries.flatMap(entry=>Object.entries(entry.pairs).map(
   ([skill, text])=>[entry.id+'/'+skill, text]
@@ -34,16 +40,16 @@ function inline(file){
   return 'data:image/webp;base64,'+bytes.toString('base64');
 }
 const artwork=textOnly?null:{
-  stickers:release.stickers.map(({file,pairs,...item})=>({...item,src:inline(file)})),
+  stickers:release.stickers.map(({file,pairs,...item})=>withThumbnail({...item,src:inline(file)})),
   props:Object.fromEntries(Object.entries(release.props).map(([id,file])=>[id,inline(file)]))
 };
 let html=source;
-for(const [name, data] of Object.entries({FORMAL_SKILLS:skills,ACTION_PAIRS:pairs,SCENES:scenes,RELEASE_ARTWORK:artwork,USER_STICKERS:userStickers})){
+for(const [name, data] of Object.entries({FORMAL_SKILLS:skills,ACTION_PAIRS:pairs,SCENES:scenes,RELEASE_ARTWORK:artwork,USER_STICKERS:stickers.map(withThumbnail)})){
   const marker='const '+name+' = null;';
   if(html.split(marker).length!==2)throw Error('Expected one '+name+' build marker');
   html=html.replace(marker,()=> 'const '+name+' = '+JSON.stringify(data).replace(/</g,'\\u003c')+';');
 }
-if(textOnly)html=html.replace('<title>Tara · 分享候选 03</title>','<title>Tara · 轻量候选 03</title>');
+if(textOnly)html=html.replace('<title>Tara · 来信候选 04</title>','<title>Tara · 轻量来信 04</title>');
 for (const [i, script] of [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].entries()) {
   new vm.Script(script[1], { filename: `inline-${i}.js` });
 }
@@ -51,4 +57,3 @@ const folder=path.join(root,textOnly?'outputs/text-only':'dist');
 fs.mkdirSync(folder, { recursive: true });
 fs.writeFileSync(path.join(folder,'index.html'),html);
 console.log('Standalone HTML verified and written to '+folder);
-

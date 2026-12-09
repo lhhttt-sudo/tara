@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f8f2e6">
 <meta name="description" content="选一张照片，写一句祝福，寄给朋友一张年底明信片。">
 <meta name="referrer" content="no-referrer">
-<title>Tara · 分享候选 03</title>
+<title>Tara · 来信候选 04</title>
 <style>
 :root{
   --desk:#fcf4e7;
@@ -70,42 +70,43 @@ body.story-page{background:var(--paper)}
 .shell .brand>span:last-child,.shell .top .icon-pill{display:none}
 .shell .top button{color:white}
 .shell .top button:focus-visible{outline-color:white}
-.story-stage{color:var(--ink)}
-.story-screen,.mail-reply form{
-  min-height:calc(100svh - 71px - var(--safe-bottom));display:flex;flex-direction:column;
-}
-.story-toolbar{display:flex;justify-content:flex-end;align-items:center;gap:9px;min-height:44px}
-.story-tools{position:relative}
-.story-toolbar .story-image-tool,.story-tools summary{
-  display:inline-flex;align-items:center;justify-content:center;gap:6px;
-  min-height:44px;padding:3px 6px;color:var(--ink);border:0;background:transparent;
-  font-size:14px;font-weight:650;cursor:pointer;
-}
-.story-tools summary{list-style:none;min-width:44px;font-size:25px}
-.story-tools summary::-webkit-details-marker{display:none}
-.story-menu{
-  position:absolute;z-index:3;top:calc(100% + 3px);right:0;min-width:165px;
-  max-width:calc(100vw - 40px);max-height:52dvh;overflow:auto;padding:5px 10px;
-  background:var(--paper);border:1px solid var(--control-line);border-radius:4px;
-}
-.story-menu button:not([hidden]){display:block;width:100%;padding:4px 0;border:0;text-align:left}
-.story-menu .chips button{width:auto}
-.story-address-edit{display:flex;align-items:center;gap:12px;min-height:44px}
 .story-address{
   width:min(70%,260px);min-height:44px;padding:3px 0;color:var(--ink);
   border:0;border-bottom:1px solid var(--control-line);background:transparent;font-size:16px;
 }
-.story-copy{position:relative;padding:3px 21px 16px}
-.story-media:empty+.story-copy{padding-top:26px}
-.story-media:has(.is-cutout)+.story-copy{
-  margin-top:-16px;border-radius:51% 49% 0 0 / 17px 16px 0 0;background:var(--paper)
-}
-.story-footer{margin:auto 18px 0;padding-top:10px}
+.story-footer{margin:20px 22px 0}
 .story-footer .story-action{
   width:100%;min-height:51px;border:1px solid var(--primary);border-radius:999px;
   background:var(--primary);color:white;font-size:18px;font-weight:750;
 }
 .story-footer .story-action:disabled{border-color:var(--line);background:var(--soft);color:var(--muted)}
+.write-letter{padding:22px 22px 6px}
+.write-letter h1,.send-letter h1{font-size:30px;font-weight:800;line-height:1.2;letter-spacing:-.04em;overflow-wrap:anywhere}
+.letter-address{display:flex;align-items:center;gap:12px;margin-top:22px;padding-bottom:5px;border-bottom:1px solid var(--line)}
+.letter-address .story-address{width:100%;border:0;font-size:19px}
+.letter-action{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:7px 0 7px 12px;border-left:3px solid var(--primary)}
+.letter-action p,.letter-invitation{font-size:17px;line-height:1.5;font-weight:650;overflow-wrap:anywhere}
+.letter-action p{padding-block:9px}
+.letter-action button{flex:none;font-size:14px}
+.letter-invitation{margin-top:14px;padding-left:12px;border-left:3px solid var(--primary)}
+.letter-extras{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px}
+.letter-image-tool{display:flex;align-items:center;gap:8px;min-width:75px;background:none;border:0;padding-inline:0;font-size:15px}
+.letter-thumb{display:grid;place-items:center;width:47px;height:47px;background:#eae6dc;border-radius:6px;overflow:hidden}
+.letter-thumb img{width:100%;height:100%;object-fit:contain;display:block}
+.letter-sender{max-width:52%}
+.letter-sender .story-address{width:100%;text-align:right}
+.send-letter{padding:14px 22px 24px}
+.send-letter h1{margin:18px 0}
+.send-letter .actions{margin:14px 0 0}
+.send-letter .actions button{flex:1}
+.letter-response{padding:16px 21px;border-top:1px solid var(--line)}
+.letter-response textarea{width:100%;min-height:58px;border:0;background:none;padding:0;resize:none;line-height:1.5;font:450 18px/1.5 var(--font);line-break:strict}
+.letter-response .actions .mail-primary{width:auto;flex:1}
+.preview-bar{display:flex;align-items:center;justify-content:space-between;padding:0 18px;color:var(--muted);font-size:14px;background:var(--paper)}
+#guest-card .mail-art{max-height:min(57vw,255px)}
+.skill-option+.skill-option{border-top:1px solid var(--line)}
+.skill-option .choice.pairing-option{margin-left:13px;width:calc(100% - 13px);color:var(--primary)}
+.skill-option .pairing-option small{margin-bottom:3px;color:inherit}
 .poster-page .shell{padding:0 0 calc(16px + var(--safe-bottom))}
 .poster-page .poster-image{border:0;border-radius:0}
 .poster-page #main .actions{margin-inline:18px}
@@ -256,7 +257,13 @@ body.sheet-open{overflow:hidden}
 .sheet-footer{padding:8px 12px calc(8px + var(--safe-bottom));border-top:1px solid var(--line)}
 .sticker-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .sticker-option{display:flex;flex-direction:column;align-items:center;gap:5px;padding:0 0 4px;font-size:13px;border:0;border-bottom:1px solid transparent;border-radius:0;background:none}
-.sticker-option img{width:100%;display:block;aspect-ratio:1;object-fit:contain;background:var(--soft);border-radius:4px 9px 6px 3px}
+.sticker-option{position:relative;display:block;text-align:center;overflow-wrap:anywhere}
+.sticker-option img{width:100%;display:block;aspect-ratio:1;object-fit:contain;background:#ebe7dd;border-radius:4px}
+.sticker-option span{display:block;margin-top:5px;font-size:13px;line-height:1.3}
+.sticker-option[aria-pressed="true"]::after{
+ content:"✓";position:absolute;top:8px;right:8px;display:grid;place-items:center;width:21px;height:21px;
+ border-radius:50%;background:var(--primary);color:white;font-weight:800
+}
 .sticker-option[aria-pressed=true]{border-color:var(--primary)}
 .sticker-option[aria-pressed=true] span,#remove-sticker[aria-pressed=true]{text-decoration:underline;text-underline-offset:3px;font-weight:700}
 .album-row{display:flex;gap:8px;align-items:center}
@@ -335,7 +342,7 @@ span.env-stock,span.seal-flap-photo{background:#c5aa84}
 .open-letter:active .open-label{background:#f5dfb6}
 
 .mail-art{
-  position:relative;isolation:isolate;overflow:hidden;
+  position:relative;isolation:isolate;overflow:hidden;width:100%;
   aspect-ratio:1080/var(--hero-height);background:var(--mail-stock);
 }
 .mail-art.is-cutout{background:var(--mail-blue)}
@@ -393,11 +400,9 @@ span.env-stock,span.seal-flap-photo{background:#c5aa84}
 .mail-page .quiet:focus-visible,.mail-page .mail-primary:focus-visible,.reply-image-tool:focus-visible{outline-color:var(--mail-blue)}
 .mail-page.is-typing .mail-art{min-height:0}
 .mail-page.is-typing .mail-art img{height:var(--editing-art,135px)}
-.compose-action p{overflow-wrap:anywhere}
-.story-toolbar #toggle-more-skills{font-size:14px;white-space:nowrap}
 #compose-form .wish-input{
-  font:450 clamp(17px,4.6vw,19px)/1.5 var(--font);
-  padding:0;margin:11px 0 0;border:0;background:none;line-break:strict;
+  min-height:68px;font:550 clamp(19px,5.25vw,24px)/1.5 var(--font);
+  padding:0;margin:20px 0 9px;border:0;background:none;line-break:strict;
 }
 #compose-form.is-keyboard-open .mail-art,.mail-page.is-typing .mail-art{
   aspect-ratio:auto;height:var(--editing-art,135px);
@@ -2792,7 +2797,6 @@ const EGGS = {
  '忙得忘了照顾自己':{name:'给自己留位置',desc:'你的感受，也值得排进今天的日程。',action:'问自己：此刻我需要休息、喝水，还是聊一聊？'},
  '想联系却不好开口':{name:'轻量开场白',desc:'不用准备一场长谈，一句想到你就足够。',action:'发一句：看到这个，觉得你可能会喜欢。'}
 };
-const WISHES=['愿你新的一年，想做的事都有一个小小的开始。','年底了，愿你有好好休息的底气，也有重新出发的勇气。','愿明年的日常，多一点开心，少一点为难自己。'];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const LOCAL_MATERIALS = null;
@@ -2801,22 +2805,32 @@ const RELEASE_ARTWORK = null;
 const USER_STICKERS = null;
 const SCENES = null;
 const {stickers:privateArtwork=[],envelope:ENVELOPE_PHOTO='',wax:ENVELOPE_WAX=''}=LOCAL_MATERIALS||{};
-const STICKERS=[...privateArtwork,...(RELEASE_ARTWORK?.stickers||[]),...(USER_STICKERS||[])].filter((item,index,all)=>all.findIndex(other=>other.id===item.id)===index);
+const STICKERS=[...(RELEASE_ARTWORK?.stickers||[]),...(USER_STICKERS||[]),...privateArtwork]
+ .filter((item,index,all)=>all.findIndex(other=>other.id===item.id)===index);
 const findSticker=id=>STICKERS.find(s=>s.id===id)||null;
 const defaultSticker=findSticker('cat')?.id||findSticker('lamp')?.id||'';
-let draft={from:'',to:'',wish:'',skill:defaultSticker==='cat'&&FORMAL_SKILLS?'tara-first-internship':SKILLS[0].id,egg:'',sticker:defaultSticker};
-try { const saved=JSON.parse(localStorage.getItem('blessing-draft-v1'));if(saved&&typeof saved==='object') for(const k of Object.keys(draft)) if(typeof saved[k]==='string')draft[k]=saved[k]; } catch {}
+let draft={from:'',to:'',wish:'',skill:defaultSticker==='cat'&&FORMAL_SKILLS?'tara-first-internship':SKILLS[0].id,pair:'',egg:'',sticker:defaultSticker};
+try{
+ const saved=JSON.parse(localStorage.getItem('blessing-draft-v1'));
+ if(saved&&typeof saved==='object'){
+  for(const k of Object.keys(draft))if(typeof saved[k]==='string')draft[k]=saved[k];
+  if(typeof saved.pair!=='string')draft.pair=suggestedPair(draft.skill,draft.sticker);
+ }
+}catch{}
 if(draft.skill&&!hasSkill(draft.skill))draft.skill='';if(!EGGS[draft.egg])draft.egg='';if(draft.sticker&&!findSticker(draft.sticker))draft.sticker=defaultSticker;
 let composeArtwork=null,replyArtwork=null,picker=null;
-let gift=null,receipt=null,category='全部',eggOpen=false,letterPhase='sealed',cardFlipped=false,showAllReplySkills=false,replyMode='read',replySkill=FORMAL_SKILLS?'tara-small-talk':'thanks',replyName='',replyAdvice='',replySticker='',toastTimer,wishIdx=0,soundOn=false,audioCtx=null;
-const ARTWORK_NOTE='自选图只出现在分享图里。';
+let gift=null,receipt=null,category='全部',letterPhase='sealed',cardFlipped=false,showAllReplySkills=false,replyMode='read',replySkill=FORMAL_SKILLS?'tara-small-talk':'thanks',replyPair='',replyName='',replyAdvice='',replySticker='',giftPreview=false,toastTimer,soundOn=false,audioCtx=null;
+const ARTWORK_NOTE='相册图片只出现在分享图里，收信链接不带图。';
 const findSkill=id=>SKILLS.find(s=>s.id===id)||LEGACY_SKILLS.find(s=>s.id===id)||SKILLS[0];
-function actionPair(skill,sticker){
+function suggestedPair(skill,sticker){
  const key=sticker+'/'+skill;
- return typeof ACTION_PAIRS?.[key]==='string'||SCENES?.[key]?key:'';
+ return typeof ACTION_PAIRS?.[key]==='string'?key:'';
+}
+function validPair(skill,pair){
+ return typeof pair==='string'&&pair.endsWith('/'+skill)&&(typeof ACTION_PAIRS?.[pair]==='string'||Boolean(SCENES?.[pair]));
 }
 function actionText(skill,pair=''){
- return skill?(ACTION_PAIRS?.[pair]||findSkill(skill).action):'';
+ return skill?(validPair(skill,pair)&&ACTION_PAIRS?.[pair]||findSkill(skill).action):'';
 }
 const makeId=()=>{if(globalThis.crypto?.getRandomValues){const bytes=new Uint8Array(12);crypto.getRandomValues(bytes);return Array.from(bytes,b=>b.toString(16).padStart(2,'0')).join('');}return Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,10);};
 const parseMovieReply=msg=>{if(typeof msg!=='string')return null;const m=msg.match(/^《([^\n]{1,36})》(?:\n([\s\S]*))?$/);return m?{title:m[1].trim(),note:(m[2]||'').trim()}:null;};
@@ -2844,8 +2858,8 @@ const propStarts={
  stamp:'translateY(-14%) rotate(-6deg) scale(1.14)',
  fan:'translateY(9%) rotate(15deg) scale(.93)'
 };
-function artScene(sticker,pair){
- const scene=SCENES?.[pair];
+function artScene(sticker,skill){
+ const scene=SCENES?.[sticker.id+'/'+skill];
  const prop=scene&&RELEASE_ARTWORK?.props[scene.prop];
  const key=prop&&scene.prop==='offwork-key';
  const fit=artworkFit(sticker),height=heroHeight(sticker);
@@ -2862,14 +2876,8 @@ function artScene(sticker,pair){
 function boxStyle([x,y,w,h],height){
  return `left:${x/10.8}%;top:${100*y/height}%;width:${w/10.8}%;height:${100*h/height}%`;
 }
-function photoMarkup(sticker,side='',extra=''){
- if(!sticker){
-  return side?`<button type="button" class="add-sticker" data-pick-sticker="${side}" aria-haspopup="dialog">加张图</button>`:'';
- }
- const style=artworkFit(sticker)==='cover'?' fills-frame':'';
- const img=`<span class="photo-field"><img src="${sticker.src}" alt="${side?'':esc(sticker.label)}"></span>`;
- if(!side)return `<figure class="postcard-photo${style}${extra}">${img}</figure>`;
- return `<button type="button" class="postcard-photo${style}" data-pick-sticker="${side}" aria-haspopup="dialog" aria-label="换图，当前是${esc(sticker.label)}">${img}<span class="photo-caption"><span class="photo-action"><span class="object-icon sticker-icon" aria-hidden="true"></span>换图</span></span></button>`;
+function photoMarkup(sticker){
+ return `<figure class="postcard-photo"><span class="photo-field"><img src="${sticker.src}" alt="${esc(sticker.label)}"></span></figure>`;
 }
 function showStickerChoice(side){
  const local=side==='compose'?composeArtwork:replyArtwork;
@@ -2877,7 +2885,8 @@ function showStickerChoice(side){
  const holder=$('#'+side+'-polaroid');
  const sticker=local||findSticker(selected);
  const pictureTool=$('#'+side+'-image-tool');
- if(side==='reply'&&pictureTool&&replyMode==='advice')holder.innerHTML=mailArt(sticker);
+ if(holder)holder.innerHTML=sticker?`<img src="${sticker.thumb||sticker.src}" alt="${esc(sticker.label)}">`:'';
+ if(holder)holder.hidden=!sticker;
  if(pictureTool)pictureTool.querySelector('span:last-child').textContent=sticker?'换图':'加图';
  const note=$('#'+side+'-sticker-notice');
  note.textContent=local?ARTWORK_NOTE:'';
@@ -2893,7 +2902,7 @@ function openStickerPicker(side){
  $('#sticker-error').textContent='';
  $('#album-note').textContent=ARTWORK_NOTE;
  $('#album-sticker').disabled=false;
- $('#sticker-options').innerHTML=STICKERS.map(st=>`<button type="button" class="sticker-option" data-sticker="${st.id}" aria-pressed="${!local&&current===st.id}" aria-label="${esc(st.label)}"><img src="${st.src}" alt="" loading="lazy" decoding="async"></button>`).join('');
+ $('#sticker-options').innerHTML=STICKERS.map(st=>`<button type="button" class="sticker-option" data-sticker="${st.id}" aria-pressed="${!local&&current===st.id}" aria-label="${esc(st.label)}"><img src="${st.thumb||st.src}" alt="" loading="lazy"><span>${esc(st.label)}</span></button>`).join('');
  $('#remove-sticker').setAttribute('aria-pressed',String(!local&&!current));
  picker={side};
  $('[data-pick-sticker="'+side+'"]').focus({preventScroll:true});
@@ -2962,22 +2971,9 @@ function canGenerateGift(){return Boolean(draft.skill||draft.wish.trim()||draft.
 function updateComposerAction(){
  const selected=$('#selected-action');
  if(!selected)return;
- const art=composeArtwork||findSticker(draft.sticker);
- const pair=actionPair(draft.skill,art?.id||'');
- selected.textContent=actionText(draft.skill,pair);
- const holder=$('#compose-polaroid');
- if(holder.dataset.pair!==pair||holder.querySelector('.hero-photo img')?.getAttribute('src')!==art?.src){
-  holder.innerHTML=mailArt(art,pair,holder.dataset.pair!==undefined);
-  holder.dataset.pair=pair;
- }
+ selected.textContent=actionText(draft.skill,draft.pair);
  selected.hidden=!draft.skill;
- $('#toggle-more-skills').textContent=draft.skill?'换行动':'选行动';
- const byline=$('#compose-byline');
- byline.textContent=mailSignature(draft.from.trim(),draft.to.trim());
- byline.hidden=!byline.textContent;
- const credit=$('#compose-credit');
- credit.textContent=draft.skill?findSkill(draft.skill).source||'':'';
- credit.hidden=!credit.textContent;
+ $('#toggle-more-skills').textContent=draft.skill?'换一件':'选一件小事';
  $('#generate').disabled=!canGenerateGift();
 }
 function fitTextArea(field){
@@ -2989,42 +2985,27 @@ function composeAddress(name,label,value){
   maxlength="12" placeholder="${label}" value="${esc(value)}" autocomplete="off" enterkeyhint="done">`;
 }
 function renderCompose(){
+ giftPreview=false;
  show(`<form id="compose-form" class="story-screen" aria-label="写明信片" novalidate>
-  <article class="story-stage" id="compose-card">
-    <div class="story-media" id="compose-polaroid"></div>
-    <div class="story-copy">
-    <div class="story-toolbar">
-      <button type="button" class="quiet secondary-link" id="toggle-more-skills" aria-haspopup="dialog">换行动</button>
-      <button type="button" class="story-image-tool" id="compose-image-tool" data-pick-sticker="compose" aria-haspopup="dialog">
-        <span class="object-icon sticker-icon" aria-hidden="true"></span><span>换图</span>
-      </button>
-      <details class="story-tools" id="compose-tools">
-        <summary aria-label="信件设置">⋯</summary>
-        <div class="story-menu">
-          <button type="button" class="quiet" data-edit-name="to">收件人</button>
-          <button type="button" class="quiet" data-edit-name="from">署名</button>
-          <button type="button" class="quiet" id="roll-wish">换一句祝福</button>
-          <button type="button" class="quiet" id="toggle-egg" aria-expanded="${eggOpen}">${draft.egg?'背面彩蛋：'+esc(EGGS[draft.egg].name):'加个背面彩蛋'}</button>
-          <div id="egg-drawer" ${eggOpen?'':'hidden'}>
-            <div class="chips" id="egg-options" role="group" aria-label="想跨过的小坎">${chipList(Object.keys(EGGS),draft.egg,'data-egg')}</div>
-            <button type="button" class="quiet" id="no-egg">不放彩蛋</button>
-          </div>
-        </div>
-      </details>
-    </div>
-    <div class="story-address-edit" hidden><span>给</span>${composeAddress('to','收件人',draft.to)}</div>
-    <div class="story-address-edit" hidden><span>署名</span>${composeAddress('from','署名',draft.from)}</div>
-    <div class="compose-action">
-      <p class="mail-action" id="selected-action"></p>
-    </div>
-      <textarea aria-label="祝福正文" class="wish-input" id="wish" name="wish" rows="1" maxlength="80" enterkeyhint="done" placeholder="添句祝福">${esc(draft.wish)}</textarea>
-      <p class="skill-credit" id="compose-credit" hidden></p>
-      <p class="mail-signature" id="compose-byline" hidden></p>
-      <p class="artwork-note sticker-inline-note" id="compose-sticker-notice" hidden></p>
-    </div>
-  </article>
+  <div class="write-letter">
+   <h1>给朋友写封信</h1>
+   <label class="letter-address"><span>给</span>${composeAddress('to','朋友的名字',draft.to)}</label>
+   <textarea aria-label="想说的话" class="wish-input" id="wish" name="wish" rows="2" maxlength="80" enterkeyhint="done" placeholder="想对朋友说什么？">${esc(draft.wish)}</textarea>
+   <div class="letter-action">
+    <p id="selected-action"></p>
+    <button type="button" class="quiet secondary-link" id="toggle-more-skills" aria-haspopup="dialog">选一件小事</button>
+   </div>
+   <div class="letter-extras">
+    <button type="button" class="letter-image-tool" id="compose-image-tool" data-pick-sticker="compose" aria-haspopup="dialog">
+     <span class="letter-thumb" id="compose-polaroid" hidden></span><span>加图</span>
+    </button>
+    <label class="letter-sender">${composeAddress('from','署名',draft.from)}</label>
+   </div>
+   <p class="artwork-note sticker-inline-note" id="compose-sticker-notice" hidden></p>
+   ${draft.egg?'<button class="quiet" type="button" id="no-egg">移除背面彩蛋</button>':''}
+  </div>
   <div class="story-footer">
-    <button class="primary story-action" type="submit" id="generate">${deliveryScope(new URL(location.href))==='preview'?'预览明信片':'生成分享图'}</button>
+    <button class="primary story-action" type="submit" id="generate">${deliveryScope(new URL(location.href))==='preview'?'预览来信':'分享来信'}</button>
   </div>
  </form>
  <dialog id="skill-drawer" class="bottom-sheet" aria-labelledby="skill-drawer-title">
@@ -3041,14 +3022,7 @@ function renderCompose(){
    event.preventDefault();
    field.blur();
   }
-  if(event.key==='Escape'&&$('#compose-tools').open){
-   $('#compose-tools').open=false;
-   $('#compose-tools summary').focus();
-  }
  });
- for(const field of form.querySelectorAll('.story-address')){
-  field.addEventListener('blur',()=>{field.parentElement.hidden=true;});
- }
  form.addEventListener('input',event=>{
   const field=event.target;
   if(!['from','to','wish'].includes(field.name))return;
@@ -3069,20 +3043,33 @@ function renderSkillDrawer(){
  $('#filters').innerHTML=chipList(['全部','做点小事','照顾自己','和人靠近','找点好玩'],category,'data-category');
  const list=category==='全部'?SKILLS:SKILLS.filter(s=>s.cat===category);
  const sticker=composeArtwork?'':draft.sticker;
- $('#drawer-cards').innerHTML=`<button type="button" class="choice" data-skill="" aria-pressed="${draft.skill===''}">不附行动</button>`+list.map(s=>`<button type="button" class="choice" data-skill="${s.id}" aria-pressed="${draft.skill===s.id}"><strong>${esc(actionText(s.id,actionPair(s.id,sticker)))}</strong><small>${esc(s.name)}</small>${skillCredit(s)}</button>`).join('');
+ $('#drawer-cards').innerHTML=list.map(s=>skillOption(s,sticker,draft.skill,draft.pair)).join('')+`<button type="button" class="choice" data-skill="" aria-pressed="${draft.skill===''}">只寄一句话</button>`;
+}
+function skillOption(skill,sticker,selected,pair,reply=false){
+ const attr=reply?'data-reply-skill':'data-skill';
+ const suggestion=suggestedPair(skill.id,sticker);
+ const chosen=skill.id===selected&&validPair(skill.id,pair)&&ACTION_PAIRS?.[pair]?pair:'';
+ const wordings=[...new Set([chosen,suggestion].filter(Boolean))];
+ return `<div class="skill-option">
+  <button type="button" class="choice" ${attr}="${skill.id}" aria-pressed="${skill.id===selected&&!chosen}">
+   <strong>${esc(skill.action)}</strong><small>${esc(skill.name)}</small>${skillCredit(skill)}
+  </button>
+  ${wordings.map(key=>`<button type="button" class="choice pairing-option" ${attr}="${skill.id}" data-wording="${esc(key)}" aria-pressed="${chosen===key}"><small>${key===chosen&&key!==suggestion?'当前说法':'配图说法'}</small><strong>${esc(ACTION_PAIRS[key])}</strong></button>`).join('')}
+ </div>`;
 }
 async function submitGift(){
  if(!canGenerateGift())return;
  const wish=draft.wish.trim();
  const sticker=composeArtwork?'':draft.sticker;
- gift={v:1,type:'gift',id:makeId(),from:draft.from.trim().slice(0,12),to:draft.to.trim().slice(0,12),wish:wish.slice(0,80),skill:draft.skill,egg:draft.egg,sticker,pair:actionPair(draft.skill,sticker),date:new Date().toISOString()};
+ gift={v:1,type:'gift',id:makeId(),from:draft.from.trim().slice(0,12),to:draft.to.trim().slice(0,12),wish:wish.slice(0,80),skill:draft.skill,egg:draft.egg,sticker,pair:validPair(draft.skill,draft.pair)?draft.pair:'',date:new Date().toISOString()};
  saveDraft();
- await renderPoster();
+ if(delivery(gift).url)await renderPoster();
+ else receiveGift(gift,true);
 }
 // 用固定结构减少二维码密度；decode 同时接受骨架第一版对象格式与无贴纸旧链接。
 function encode(data){const packed=data.type==='gift'?[2,'g',data.id,data.from,data.to,data.date,data.wish,data.skill,data.egg,data.sticker||'']:[2,'r',data.id,data.from,data.to,data.date,data.giftId,data.mode,data.message,data.skill,data.sticker||''];if(data.pair)packed.push(data.pair);const bytes=new TextEncoder().encode(JSON.stringify(packed));let raw='';for(const b of bytes)raw+=String.fromCharCode(b);return btoa(raw).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');}
 function decode(token){if(!token||token.length>7000)throw Error('链接内容过长或不完整');const raw=atob(token.replace(/-/g,'+').replace(/_/g,'/'));const d=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(Uint8Array.from(raw,c=>c.charCodeAt(0))));if(!Array.isArray(d))return {...d,sticker:d.sticker||''};if(d[0]!==2||!['g','r'].includes(d[1]))throw Error('链接版本暂不支持');const obj={v:1,type:d[1]==='g'?'gift':'receipt',id:d[2],from:d[3],to:d[4],date:d[5]};return obj.type==='gift'?{...obj,wish:d[6],skill:d[7],egg:d[8],sticker:d[9]||'',pair:d[10]||''}:{...obj,giftId:d[6],mode:d[7],message:d[8],skill:d[9],sticker:d[10]||'',pair:d[11]||''};}
-function validate(d){if(!d||d.v!==1||!['gift','receipt'].includes(d.type))throw Error('链接版本暂不支持');for(const k of ['id','from','to','date'])if(typeof d[k]!=='string')throw Error('链接内容不完整');if(d.id.length>80||d.from.length>12||d.to.length>12||!Number.isFinite(Date.parse(d.date)))throw Error('链接格式有误');if(typeof d.sticker!=='string'||!/^[-a-z0-9]{0,20}$/.test(d.sticker))d.sticker='';if(d.type==='gift'){if(typeof d.wish!=='string'||d.wish.length>80||(d.skill!==''&&!hasSkill(d.skill))||typeof d.egg!=='string'||(d.egg&&!EGGS[d.egg]))throw Error('祝福卡内容有误');}else{if(!['advice','skill'].includes(d.mode)||typeof d.giftId!=='string'||d.giftId.length>80)throw Error('回礼信息有误');if(d.mode==='advice'&&(typeof d.message!=='string'||d.message.length>100))throw Error('回礼留言有误');if(d.mode==='skill'&&!hasSkill(d.skill))throw Error('回礼卡不存在');}if(d.pair!==actionPair(d.skill,d.sticker)||(d.type==='receipt'&&d.mode!=='skill'))d.pair='';return d;}
+function validate(d){if(!d||d.v!==1||!['gift','receipt'].includes(d.type))throw Error('链接版本暂不支持');for(const k of ['id','from','to','date'])if(typeof d[k]!=='string')throw Error('链接内容不完整');if(d.id.length>80||d.from.length>12||d.to.length>12||!Number.isFinite(Date.parse(d.date)))throw Error('链接格式有误');if(typeof d.sticker!=='string'||!/^[-a-z0-9]{0,20}$/.test(d.sticker))d.sticker='';if(d.type==='gift'){if(typeof d.wish!=='string'||d.wish.length>80||(d.skill!==''&&!hasSkill(d.skill))||typeof d.egg!=='string'||(d.egg&&!EGGS[d.egg]))throw Error('祝福卡内容有误');}else{if(!['advice','skill'].includes(d.mode)||typeof d.giftId!=='string'||d.giftId.length>80)throw Error('回礼信息有误');if(d.mode==='advice'&&(typeof d.message!=='string'||d.message.length>100))throw Error('回礼留言有误');if(d.mode==='skill'&&!hasSkill(d.skill))throw Error('回礼卡不存在');}if(!validPair(d.skill,d.pair)||(d.type==='receipt'&&d.mode!=='skill'))d.pair='';return d;}
 function deliveryScope(url){
  if((LOCAL_MATERIALS&&LOCAL_MATERIALS.shareOrigin!==url.origin)||!['http:','https:'].includes(url.protocol)||url.username||url.password)return 'preview';
  if(LOCAL_MATERIALS&&url.protocol==='http:')return 'test';
@@ -3310,7 +3297,7 @@ async function drawPoster(data,destination,artwork){
    const [envelope,wax]=await Promise.all([loadImg(ENVELOPE_PHOTO),loadImg(ENVELOPE_WAX)]);
    paintPostcard(poster,data,title,detail,envelope,null,null,wax);
   }else{
-   const scene=img?artScene(sticker,data.pair):null;
+  const scene=img?artScene(sticker,data.skill):null;
    const prop=scene?.prop?await loadImg(scene.prop).catch(()=>null):null;
    paintPostcard(poster,data,title||(img?'':'给你的明信片'),detail,img,scene,prop);
   }
@@ -3388,8 +3375,8 @@ function savePoster(image,name,button){
 function imageStatusMarkup(){
  return '<p class="image-status" id="image-status" role="status"></p><button class="quiet secondary-link" type="button" id="retry-image" hidden>重试生成图片</button>';
 }
-function linkStatusMarkup(label){
- return '<p class="copy-status" id="copy-status" role="status"></p><div class="link-field"><input readonly hidden id="share-link" aria-label="'+label+'"></div>';
+function linkStatusMarkup(label,url){
+ return '<p class="copy-status" id="copy-status" role="status"></p><div class="link-field"><input readonly hidden id="share-link" aria-label="'+label+'" value="'+esc(url)+'"></div>';
 }
 function postcardImageAlt(data,artwork,destination){
  const isGift=data.type==='gift';
@@ -3430,22 +3417,30 @@ function mountPoster(img,save,data,artwork,destination,preview=null){
  retry.addEventListener('click',render);
  return render();
 }
-async function renderPoster(){
+async function renderPoster(showImage=false){
  const destination=delivery(gift);
  const sharing=Boolean(destination.url);
- show(`<button class="quiet back" id="edit-gift">← 返回修改信件</button>
-  ${deliveryNotice(destination)}${imageStatusMarkup()}
-  <img id="gift-poster" class="poster-image" alt="${esc(postcardImageAlt(gift,composeArtwork,destination))}" hidden>
-  <div class="actions"><button class="primary" id="save-poster" disabled>${sharing?'保存分享图':'保存预览图'}</button><button id="try-guest">预览来信</button></div>
-  ${sharing?`<div class="actions"><button class="quiet secondary-link" id="copy-gift">${destination.scope==='test'?'复制本机测试链接':destination.scope==='lan'?'复制同网链接':'复制来信链接'}</button></div>${linkStatusMarkup('来信链接')}`:''}`);
- await mountPoster($('#gift-poster'),$('#save-poster'),gift,composeArtwork,destination);
+ const copy=destination.scope==='test'?'复制本机测试链接':destination.scope==='lan'?'复制同网链接':'复制来信链接';
+ show(`<section class="send-letter" aria-label="分享来信">
+  <button class="quiet back" id="edit-gift">返回写信</button>
+  <h1>${gift.to?'给 '+esc(gift.to)+' 的信':'分享来信'}</h1>
+  ${deliveryNotice(destination)}
+  ${showImage?`${imageStatusMarkup()}<img id="gift-poster" class="poster-image" alt="${esc(postcardImageAlt(gift,composeArtwork,destination))}" hidden>`:''}
+  <div class="actions">
+   ${sharing?`<button class="primary" id="copy-gift">${copy}</button>`:''}
+   ${showImage?`<button id="save-poster" ${sharing?'':'class="primary"'} disabled>${sharing?'保存分享图':'保存预览图'}</button>`:`<button id="prepare-gift-poster">${sharing?'生成分享图':'预览分享图'}</button>`}
+   <button class="quiet secondary-link" id="try-guest">预览收信页</button>
+  </div>
+  ${sharing?linkStatusMarkup('来信链接',destination.url):''}
+ </section>`);
+ if(showImage)await mountPoster($('#gift-poster'),$('#save-poster'),gift,composeArtwork,destination);
 }
 function mailSignature(from,to){
  return from&&to?from+' to '+to:from||(to?'To '+to:'');
 }
-function mailArt(sticker,pair='',entering=false){
+function mailArt(sticker,skill='',entering=false){
  if(!sticker)return '';
- const scene=artScene(sticker,pair);
+ const scene=artScene(sticker,skill);
  return `<div class="mail-art is-${scene.fit}" style="--hero-height:${scene.height}">
   <div class="hero-photo" style="${boxStyle(scene.photo,scene.height)};--scene-fit:${scene.cover?'cover':'contain'};--scene-y:${scene.bottom?'bottom':'center'}">${photoMarkup(sticker)}</div>
   ${scene.prop?`<span class="scene-prop${entering?' is-entering':''}" style="${boxStyle(scene.box,scene.height)};--prop-start:${scene.motion}" aria-hidden="true"><img src="${scene.prop}" alt="" draggable="false">${scene.key?'<b>下班</b>':''}</span>`:''}
@@ -3482,17 +3477,16 @@ function renderGuest(){
  const sender=esc(s.from||'一位朋友');
  const signature=esc(mailSignature(s.from,s.to));
  const sealed=letterPhase==='sealed';
- if(replyMode==='advice'){renderActionReply();return;}
- show(`<div class="mail-screen letter-scene${sticker?.peek?' has-peek':''}" id="letter-scene" data-phase="${letterPhase}">
+ show(`${giftPreview?'<div class="preview-bar"><button class="quiet" id="edit-gift">返回写信</button><span>收信预览</span></div>':''}<div class="mail-screen letter-scene${sticker?.peek?' has-peek':''}" id="letter-scene" data-phase="${letterPhase}">
   ${sealed?sealedLetter(sender,esc(s.to||'你'),signature):''}
   <div class="letter-paper" id="letter-paper"${sealed?' inert aria-hidden="true"':''}>
   <section class="reading-scene" id="opened-letter" tabindex="-1" aria-label="${sender}的来信">
     <div class="flip-inner ${cardFlipped?'is-flipped':''}" id="gift-flip">
       <article class="gift-card${sticker?'':' is-text-only'}" id="guest-card">
-        ${mailArt(sticker,s.pair)}
+        ${mailArt(sticker,s.skill)}
         <div class="mail-copy">
-          ${skill?`<h1 class="mail-action">${esc(actionText(skill.id,s.pair))}</h1>`:''}
-          ${s.wish?`<p class="${skill?'mail-wish':'mail-action'} gift-blessing">${esc(s.wish)}</p>`:''}
+          ${s.wish?`<h1 class="mail-action gift-blessing">${esc(s.wish)}</h1>`:''}
+          ${skill?(s.wish?`<p class="letter-invitation">${esc(actionText(skill.id,s.pair))}</p>`:`<h1 class="mail-action">${esc(actionText(skill.id,s.pair))}</h1>`):''}
           ${skill?skillCredit(skill):''}
           ${signature?`<p class="mail-signature">${signature}</p>`:''}
         </div>
@@ -3506,14 +3500,13 @@ function renderGuest(){
     ${s.egg?`<button type="button" class="quiet secondary-link" id="peek-egg" aria-expanded="${cardFlipped}">${cardFlipped?'返回正面':'看背面彩蛋'}</button>`:''}
   </section>
   </div>
-  ${replyMode==='read'?`<section class="mail-footer" id="letter-reply" aria-label="回礼" ${sealed?'hidden':''}>
-    <button type="button" class="mail-primary" id="quick-reply">回一张</button>
-    <button type="button" class="quiet secondary-link" data-reply-mode="skill">回赠行动</button>
-  </section>`:`<section id="reply-panel" class="reply-panel" aria-label="回赠行动">
+  ${replyMode==='read'?`<section class="mail-footer" id="letter-reply" aria-label="回应" ${sealed?'hidden':''}>
+    ${giftPreview?`<button type="button" class="mail-primary" id="share-previewed">${delivery(s).url?'回到分享':'预览分享图'}</button>`:'<button type="button" class="mail-primary" id="quick-reply">回一句</button><button type="button" class="quiet secondary-link" data-reply-mode="skill">回赠行动</button>'}
+  </section>`:replyMode==='advice'?actionReplyMarkup():`<section id="reply-panel" class="reply-panel" aria-label="回赠行动">
     <form id="reply-form" novalidate>
       <div id="reply-content"></div>
       <div id="reply-common"></div>
-      <div class="actions"><button class="mail-primary" type="submit" id="reply-submit">生成回礼</button></div>
+      <div class="actions"><button class="mail-primary" type="submit" id="reply-submit">分享回应</button></div>
     </form>
     <button type="button" class="quiet secondary-link return-to-letter" data-reply-mode="read">返回来信</button>
   </section>`}
@@ -3523,6 +3516,7 @@ function renderGuest(){
   $('#tap-open-env').addEventListener('click',openEnvelope);
  }
  if(replyMode==='read')return;
+ if(replyMode==='advice'){bindActionReply();return;}
  renderReplyOptions();
  showStickerChoice('reply');
  $('#reply-form').addEventListener('submit',event=>{
@@ -3531,26 +3525,23 @@ function renderGuest(){
  });
  $('#reply-name').addEventListener('input',event=>{replyName=event.target.value;});
 }
-function renderActionReply(){
- show(`<div class="mail-screen mail-reply" id="reply-panel" aria-label="写回礼">
+function actionReplyMarkup(){
+ return `<div class="letter-response" id="reply-panel" aria-label="写回应">
   <form id="reply-form" novalidate>
-    <div id="reply-polaroid"></div>
-    <div class="reply-copy">
-    <button type="button" class="reply-image-tool" id="reply-image-tool" data-pick-sticker="reply" aria-haspopup="dialog">
-      <span class="object-icon sticker-icon" aria-hidden="true"></span><span>换图</span>
-    </button>
-    <div class="mail-copy">
-      <textarea id="reply-advice" aria-label="回礼留言" maxlength="100" rows="2" placeholder="写句做了什么" enterkeyhint="done">${esc(replyAdvice)}</textarea>
-      <input class="reply-signature-input" id="reply-name" aria-label="署名" maxlength="12" value="${esc(replyName)}" placeholder="署名">
-      <p class="artwork-note sticker-inline-note" id="reply-sticker-notice" hidden></p>
+    <textarea id="reply-advice" aria-label="回应正文" maxlength="100" rows="2" placeholder="回一句……" enterkeyhint="done">${esc(replyAdvice)}</textarea>
+    <div class="letter-extras">
+     <button type="button" class="letter-image-tool" id="reply-image-tool" data-pick-sticker="reply" aria-haspopup="dialog"><span class="letter-thumb" id="reply-polaroid" hidden></span><span>加图</span></button>
+     <label class="letter-sender"><input id="reply-name" class="story-address" aria-label="署名" maxlength="12" value="${esc(replyName)}" placeholder="署名"></label>
     </div>
-    </div>
-    <div class="mail-footer">
-      <button type="submit" class="mail-primary" id="reply-submit">生成回礼</button>
-      <button type="button" class="quiet secondary-link" data-reply-mode="read">返回来信</button>
+    <p class="artwork-note sticker-inline-note" id="reply-sticker-notice" hidden></p>
+    <div class="actions">
+      <button type="submit" class="mail-primary" id="reply-submit">分享回应</button>
+      <button type="button" class="quiet secondary-link" data-reply-mode="read">取消</button>
     </div>
   </form>
- </div>`);
+ </div>`;
+}
+function bindActionReply(){
  showStickerChoice('reply');
  const form=$('#reply-form');
  const note=$('#reply-advice');
@@ -3579,7 +3570,7 @@ function updateReplySubmit(){
 }
 function issueReply({mode,message,skill='',artwork=replyArtwork,sticker=replySticker,from=replyName}){
  const preset=artwork?'':sticker;
- receipt={v:1,type:'receipt',id:makeId(),giftId:gift.id,from:from.trim().slice(0,12),to:gift.from,mode,message,skill,sticker:preset,pair:mode==='skill'?actionPair(skill,preset):'',date:new Date().toISOString()};
+ receipt={v:1,type:'receipt',id:makeId(),giftId:gift.id,from:from.trim().slice(0,12),to:gift.from,mode,message,skill,sticker:preset,pair:mode==='skill'&&validPair(skill,replyPair)?replyPair:'',date:new Date().toISOString()};
  return renderReceipt(true,artwork);
 }
 function letterGeometry(scene,paper){
@@ -3622,7 +3613,7 @@ function openEnvelope(){
   paper.removeAttribute('aria-hidden');
   $('#letter-reply').hidden=false;
   document.body.classList.remove('is-sealed');
-  $('#start-over').hidden=false;
+  $('#start-over').hidden=giftPreview;
   $('#opened-letter').focus({preventScroll:true});
  };
  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -3696,26 +3687,18 @@ function openEnvelope(){
  paperMotion.onfinish=paperMotion.oncancel=settle;
 }
 function renderReplyOptions(){
- $('#reply-common').innerHTML=`<div id="reply-polaroid"></div>
- <button type="button" class="reply-image-tool" id="reply-image-tool" data-pick-sticker="reply" aria-haspopup="dialog"><span class="object-icon sticker-icon" aria-hidden="true"></span><span>换图</span></button>
- <label><span class="field-label">署名</span><input class="std-input" id="reply-name" maxlength="12" value="${esc(replyName)}"></label>
+ $('#reply-common').innerHTML=`<div class="letter-extras"><button type="button" class="letter-image-tool" id="reply-image-tool" data-pick-sticker="reply" aria-haspopup="dialog"><span class="letter-thumb" id="reply-polaroid" hidden></span><span>加图</span></button>
+ <label class="letter-sender"><input class="story-address" id="reply-name" aria-label="署名" maxlength="12" placeholder="署名" value="${esc(replyName)}"></label></div>
  <p class="artwork-note sticker-inline-note" id="reply-sticker-notice" hidden></p>`;
 }
 function renderReplyContent(){
   const list=showAllReplySkills?SKILLS:SKILLS.slice(0,3);
   const sticker=replyArtwork?'':replySticker;
-  const art=replyArtwork||findSticker(sticker);
-  const pair=actionPair(replySkill,sticker);
-  const holder=$('#reply-polaroid');
-  if(holder.dataset.pair!==pair||holder.querySelector('.hero-photo img')?.getAttribute('src')!==art?.src){
-   holder.innerHTML=mailArt(art,pair,holder.dataset.pair!==undefined);
-   holder.dataset.pair=pair;
-  }
   if(!showAllReplySkills&&!list.some(s=>s.id===replySkill))list[2]=findSkill(replySkill);
-  $('#reply-content').innerHTML=`<div class="skill-list">${list.map(s=>`<button type="button" class="choice" data-reply-skill="${s.id}" aria-pressed="${s.id===replySkill}"><strong>${esc(actionText(s.id,actionPair(s.id,sticker)))}</strong><small>${esc(s.name)}</small></button>`).join('')}</div><button type="button" class="quiet secondary-link" id="toggle-more-reply-skills">${showAllReplySkills?'收起其余卡片':'更多（共 '+SKILLS.length+' 张）'}</button>`;
+  $('#reply-content').innerHTML=`<div class="skill-list">${list.map(s=>skillOption(s,sticker,replySkill,replyPair,true)).join('')}</div><button type="button" class="quiet secondary-link" id="toggle-more-reply-skills">${showAllReplySkills?'收起其余行动':'更多行动'}</button>`;
 
 }
-async function renderReceipt(isNew=false,artwork=null){
+async function renderReceipt(isNew=false,artwork=null,showImage=false){
  const destination=delivery(receipt);
  const sharing=Boolean(destination.url);
  const movie=receipt.mode==='advice'?parseMovieReply(receipt.message):null;
@@ -3726,12 +3709,19 @@ async function renderReceipt(isNew=false,artwork=null){
  const copy=sharing?`<button ${isNew?'class="primary" ':''}id="copy-receipt">${destination.scope==='test'?'复制本机回礼链接':destination.scope==='lan'?'复制同网回礼链接':'复制回礼链接'}</button>`:'';
  const save=`<button ${!isNew||!sharing?'class="primary" ':''}id="save-receipt" disabled>${movie?'保存票根':sharing?'保存回礼图':'保存预览图'}</button>`;
  const received=!isNew?receivedReceiptMarkup(receipt,movie,heading):'';
- show(`${received}${isNew&&movie?`<div class="page-heading ticket-page"><h1>${heading}</h1></div>`:''}
-  ${deliveryNotice(destination)}${imageStatusMarkup()}
-  ${isNew?`<div class="dispense-slot ${movie?'ticket-result':''} is-new">${preview}</div>`:`<details class="received-image"><summary>查看回礼图</summary>${preview}</details>`}
-  <div class="actions">${isNew?copy+save:save+copy}</div>${sharing?linkStatusMarkup('回礼链接'):''}
-  <div class="actions">${gift?'<button class="quiet" id="back-guest">返回来信</button>':''}<button class="quiet" id="receipt-new">我也寄张明信片</button></div>`);
- await mountPoster($('#receipt-poster'),$('#save-receipt'),receipt,artwork,destination,$('#view-ticket'));
+ show(`${received}<section class="send-letter" aria-label="回礼">
+  ${isNew?`<h1>${receipt.to?'回给 '+esc(receipt.to):'分享回应'}</h1>` :''}
+  ${isNew||showImage?deliveryNotice(destination):''}
+  ${showImage?`${imageStatusMarkup()}<div class="dispense-slot ${movie?'ticket-result':''}">${preview}</div>`:''}
+  <div class="actions">
+   ${isNew?copy:''}
+   ${showImage?save:`<button id="prepare-receipt-poster">${isNew?'生成回礼图':movie?'查看票根':'查看回礼图'}</button>`}
+  </div>
+  ${isNew&&sharing?linkStatusMarkup('回礼链接',destination.url):''}
+  <div class="actions">${gift?'<button class="quiet" id="back-guest">返回来信</button>':''}<button class="quiet" id="receipt-new">写封信</button></div>
+ </section>`);
+ if(showImage)await mountPoster($('#receipt-poster'),$('#save-receipt'),receipt,artwork,destination,$('#view-ticket'));
+ else $('#prepare-receipt-poster').addEventListener('click',()=>renderReceipt(isNew,artwork,true));
 }
 function receivedReceiptMarkup(data,movie,heading){
  const art=findSticker(data.sticker);
@@ -3740,21 +3730,22 @@ function receivedReceiptMarkup(data,movie,heading){
  const signature=mailSignature(data.from,data.to);
  return `<section class="mail-screen received-receipt" aria-label="收到的回礼">
   <article class="gift-card${art?'':' is-text-only'}">
-   ${mailArt(art,data.pair)}
    <div class="mail-copy">
     <h1 class="mail-action">${esc(title)}</h1>
     ${movie?.note?`<p class="mail-wish">${esc(movie.note)}</p>`:''}
     ${skill?skillCredit(skill):''}
     ${signature?`<p class="mail-signature">${esc(signature)}</p>`:''}
    </div>
+   ${mailArt(art,data.skill)}
   </article>
  </section>`;
 }
-function resetComposer(same=false){composeArtwork=null;replyArtwork=null;history.replaceState(null,'',location.pathname+location.search);if(same&&gift){draft={from:'',to:'',wish:gift.wish,skill:gift.skill,egg:'',sticker:gift.sticker};saveDraft();}category='全部';eggOpen=false;renderCompose();}
-function receiveGift(data){
+function resetComposer(){composeArtwork=null;replyArtwork=null;history.replaceState(null,'',location.pathname+location.search);category='全部';renderCompose();}
+function receiveGift(data,preview=false){
+ giftPreview=preview;
  gift=data;letterPhase='sealed';cardFlipped=false;replyMode='read';
  replyName=data.to||'';replyAdvice='';
- replySkill=FORMAL_SKILLS?'tara-small-talk':'thanks';replySticker=findSticker('return-bird')?.id||findSticker('sip')?.id||'';replyArtwork=null;showAllReplySkills=false;
+ replySkill=FORMAL_SKILLS?'tara-small-talk':'thanks';replyPair='';replySticker='';replyArtwork=null;showAllReplySkills=false;
  renderGuest();
 }
 async function route(){
@@ -3775,34 +3766,24 @@ async function route(){
  }
 }
 document.addEventListener('click',async e=>{
- const tools=$('#compose-tools');
- if(tools?.open&&!tools.contains(e.target)&&!e.target.closest('dialog'))tools.open=false;
  const b=e.target.closest('button');
  if(!b)return;
  try{
- if(b.dataset.editName){
-  const field=$('#postcard-'+b.dataset.editName);
-  tools.open=false;
-  field.parentElement.hidden=false;
-  field.focus();
-  field.select();
- }
  if(b.id==='toggle-sound'){soundOn=!soundOn;b.setAttribute('aria-pressed',String(soundOn));b.textContent=soundOn?'音效 开':'音效 关';if(soundOn)SFX.cardTick();}
- if(b.id==='roll-wish'){wishIdx=(wishIdx+1)%WISHES.length;draft.wish=WISHES[wishIdx];$('#wish').value=draft.wish;fitTextArea($('#wish'));saveDraft();updateComposerAction();SFX.cardTick();}
  if(b.dataset.pickSticker)openStickerPicker(b.dataset.pickSticker);
  if(b.id==='close-stickers')$('#sticker-sheet').close();
  if(b.id==='album-sticker')$('#sticker-file').click();
  if(b.id==='remove-sticker')applySticker('',null);
  if(b.dataset.sticker!==undefined)applySticker(b.dataset.sticker,null);
  if(b.dataset.category){category=b.dataset.category;renderSkillDrawer();$('#filters [aria-pressed=true]').focus({preventScroll:true});SFX.cardTick();}
- if(b.dataset.skill!==undefined){draft.skill=b.dataset.skill;saveDraft();updateComposerAction();$('#skill-drawer').close();SFX.cardTick();}
+ if(b.dataset.skill!==undefined){draft.skill=b.dataset.skill;draft.pair=b.dataset.wording||'';saveDraft();updateComposerAction();$('#skill-drawer').close();SFX.cardTick();}
  if(b.id==='toggle-more-skills'){renderSkillDrawer();b.focus({preventScroll:true});$('#skill-drawer').showModal();SFX.cardTick();}
  if(b.id==='close-skill-drawer')$('#skill-drawer').close();
- if(b.id==='toggle-egg'){eggOpen=!eggOpen;b.setAttribute('aria-expanded',String(eggOpen));if($('#egg-drawer'))$('#egg-drawer').hidden=!eggOpen;SFX.cardTick();}
- if(b.dataset.egg){draft.egg=draft.egg===b.dataset.egg?'':b.dataset.egg;saveDraft();if($('#egg-options'))$('#egg-options').innerHTML=chipList(Object.keys(EGGS),draft.egg,'data-egg');const ep=$('#toggle-egg');if(ep){ep.classList.toggle('has-egg',Boolean(draft.egg));ep.textContent=draft.egg?'背面彩蛋：'+EGGS[draft.egg].name:'加个背面彩蛋';}SFX.cardTick();}
- if(b.id==='no-egg'){draft.egg='';eggOpen=false;saveDraft();if($('#egg-drawer'))$('#egg-drawer').hidden=true;const ep=$('#toggle-egg');if(ep){ep.classList.remove('has-egg');ep.setAttribute('aria-expanded','false');ep.textContent='加个背面彩蛋';}SFX.cardTick();}
+ if(b.id==='no-egg'){draft.egg='';saveDraft();b.remove();}
  if(b.id==='edit-gift')renderCompose();
- if(b.id==='try-guest'){history.pushState(null,'','#gift='+encode(gift));receiveGift(gift);}
+ if(b.id==='try-guest')receiveGift(gift,true);
+ if(b.id==='share-previewed')await renderPoster(!delivery(gift).url);
+ if(b.id==='prepare-gift-poster')await renderPoster(true);
  if(b.id==='save-poster')savePoster($('#gift-poster'),'Tara明信片.png',b);
  if(b.id==='close-save')$('#save-sheet').close();
  if(b.id==='download-png')downloadPNG($('#save-image')?.src,saveSheetName,b);
@@ -3815,15 +3796,15 @@ document.addEventListener('click',async e=>{
   if(replyMode!=='read')next.tabIndex=-1;
   next.focus({preventScroll:true});
   if(replyMode==='skill')next.scrollIntoView({block:'nearest'});
+  if(replyMode==='advice')$('#reply-advice').focus();
  }
- if(b.dataset.replySkill){replySkill=b.dataset.replySkill;renderReplyContent();SFX.cardTick();}
+ if(b.dataset.replySkill){replySkill=b.dataset.replySkill;replyPair=b.dataset.wording||'';renderReplyContent();SFX.cardTick();}
  if(b.id==='toggle-more-reply-skills'){showAllReplySkills=!showAllReplySkills;renderReplyContent();SFX.cardTick();}
  if(b.id==='save-receipt')savePoster($('#receipt-poster'),$('#view-ticket')?'年底祝福回礼票根.png':'Tara回礼.png',b);
  if(b.id==='view-ticket')openSaveSheet($('#receipt-poster'),'年底祝福回礼票根.png',b,true);
  if(b.id==='copy-receipt')await copyShareLink(true);
  if(b.id==='back-guest'){letterPhase='open';renderGuest();}
  if(['start-over','receipt-new','error-new'].includes(b.id))resetComposer();
- if(b.id==='make-same')resetComposer(true);
  }catch(error){toast('操作未完成：'+error.message);}});
 $('#sticker-file').addEventListener('change',async event=>{
  const current=picker;
@@ -3833,7 +3814,7 @@ $('#sticker-file').addEventListener('change',async event=>{
  const status=$('#sticker-error');
  const button=$('#album-sticker');
  button.disabled=true;
- status.textContent='正在裁切图片…';
+ status.textContent='正在处理图片…';
  try{
   const artwork=await readAlbumSticker(file);
   if(picker===current&&$('#sticker-sheet').open)applySticker('',artwork);

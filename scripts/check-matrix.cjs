@@ -5,6 +5,7 @@ const { pathToFileURL } = require('node:url');
 const { chromium } = require(process.env.TARA_PLAYWRIGHT || 'playwright');
 const manifest = require('./materials.json');
 const release = require('./release-artwork.json');
+const published = require('./user-sticker-sources.json');
 const scenes = require('./scenes.json');
 const catalog = require('./skill-catalog.json');
 
@@ -53,22 +54,29 @@ async function exercise(page,test) {
       const hash=new URL(url).hash;
       return validate(decode(hash.slice(hash.indexOf('=')+1)));
     }
-    function checkPicture(selector){
+    function checkPicture(selector,thumbnail=false){
       const image=document.querySelector(selector);
-      check((image?.getAttribute('src')||'')===(findSticker(item)?.src||''),'Rendered picture differs from the selected asset');
+      const artwork=findSticker(item);
+      const expected=thumbnail&&artwork?.thumb||artwork?.src||'';
+      check((image?.getAttribute('src')||'')===expected,'Rendered picture differs from the selected asset');
     }
     function checkProp(selector){
       const image=document.querySelector(selector+' .scene-prop img');
       check((image?.getAttribute('src')||'')===(prop?RELEASE_ARTWORK.props[prop]:''),'Wrong prop on '+selector);
     }
     try{
-      draft={...fixture,skill,sticker:item};
+      draft={...fixture,skill,pair,sticker:item};
       composeArtwork=null;
       renderCompose();
       check(document.querySelector('#selected-action').textContent===text,'Compose wording is incorrect');
-      checkPicture('#compose-polaroid img');
-      checkProp('#compose-polaroid');
+      checkPicture('#compose-polaroid img',true);
       document.querySelector('#generate').click();
+      const createPoster=document.querySelector('#prepare-gift-poster');
+      if(createPoster)createPoster.click();
+      else{
+        document.querySelector('#tap-open-env').click();
+        document.querySelector('#share-previewed').click();
+      }
       const giftPng=await poster('#gift-poster','#save-poster');
       const outbound=linkData(gift);
       check(outbound.skill===skill && outbound.sticker===item && (outbound.pair||'')===pair,'Gift link changed the selection');
@@ -76,7 +84,7 @@ async function exercise(page,test) {
       receiveGift(outbound);
       check(getComputedStyle(document.querySelector('#guest-card h1')).visibility==='hidden','Action was visible on the sealed screen');
       document.querySelector('#tap-open-env').click();
-      check(document.querySelector('#guest-card h1').textContent===text,'Received action changed');
+      check(document.querySelector('#guest-card .letter-invitation').textContent===text,'Received action changed');
       check(document.querySelector('#guest-card .gift-blessing').textContent===fixture.wish,'Received blessing changed');
       checkPicture('#guest-card img');
       checkProp('#guest-card');
@@ -84,12 +92,14 @@ async function exercise(page,test) {
       document.querySelector('[data-reply-mode=skill]').click();
       replySticker=item;
       replySkill=skill;
+      replyPair=pair;
       showStickerChoice('reply');
       check(document.querySelector('[data-reply-skill][aria-pressed=true] strong').textContent===text,'Reply preview changed the action');
-      checkProp('#reply-polaroid');
+      checkPicture('#reply-polaroid img',true);
       painted.length=0;
       images.length=0;
       document.querySelector('#reply-submit').click();
+      document.querySelector('#prepare-receipt-poster').click();
       const replyPng=await poster('#receipt-poster','#save-receipt');
       const returned=linkData(receipt);
       check(returned.mode==='skill' && returned.skill===skill && returned.sticker===item && (returned.pair||'')===pair,'Reply link changed the selection');
@@ -126,8 +136,9 @@ async function run() {
     const stickers=await pages[0].evaluate(()=>STICKERS.map(({id})=>id));
     const inventory=[...manifest.teamFolder.filter(item=>item.role==='sticker'), ...manifest.addOns,...release.stickers];
     const hasPrivateMaterials=stickers.includes('cat');
-    const expected=hasPrivateMaterials?inventory:stickers.length?release.stickers:[];
-    assert.deepEqual(stickers,expected.map(item=>item.id));
+    const expected=stickers.length?[...release.stickers,...published]:[];
+    if(hasPrivateMaterials)expected.push(...inventory);
+    assert.deepEqual(stickers,[...new Set(expected.map(item=>item.id))]);
     assert.deepEqual(skills,catalog.map(({id,action})=>({id,action})));
     const items=['',...stickers];
     const tests=items.flatMap(item=>{
@@ -142,7 +153,7 @@ async function run() {
         const configured=scenes[item+'/'+id]||scenes[item+'/'+related];
         const pair=custom||configured?item+'/'+id:'';
         const prop=stickers.length?configured?.prop||'':'';
-        return {item,skill:id,text:custom||action,pair,prop,edited:Boolean(custom),source:entry?.source||entry?.file||'',keep};
+        return {item,skill:id,text:custom||action,pair,prop,edited:Boolean(custom),source:entry?.source||entry?.file||published.find(row=>row.id===item)?.file||'',keep};
       });
     });
     let cursor=0;
