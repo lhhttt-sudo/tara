@@ -10,6 +10,8 @@ const release = require('./release-artwork.json');
 const scenes = require('./scenes.json');
 const skills = require('./skill-catalog.json');
 const textOnly=process.argv.includes('--text-only');
+const userStickers=textOnly?[]:require('./user-stickers.json');
+if(!Array.isArray(userStickers)||new Set(userStickers.map(s=>s.id)).size!==userStickers.length||userStickers.some(s=>!/^data:image\/webp;base64,[A-Za-z0-9+/]+=*$/.test(s.src)))throw Error('Invalid supplied sticker catalog');
 const entries = [...manifest.teamFolder.filter(entry=>entry.role==='sticker'), ...manifest.addOns, ...release.stickers];
 const pairs = Object.fromEntries(entries.flatMap(entry=>Object.entries(entry.pairs).map(
   ([skill, text])=>[entry.id+'/'+skill, text]
@@ -36,7 +38,7 @@ const artwork=textOnly?null:{
   props:Object.fromEntries(Object.entries(release.props).map(([id,file])=>[id,inline(file)]))
 };
 let html=source;
-for(const [name, data] of Object.entries({FORMAL_SKILLS:skills,ACTION_PAIRS:pairs,SCENES:scenes,RELEASE_ARTWORK:artwork})){
+for(const [name, data] of Object.entries({FORMAL_SKILLS:skills,ACTION_PAIRS:pairs,SCENES:scenes,RELEASE_ARTWORK:artwork,USER_STICKERS:userStickers})){
   const marker='const '+name+' = null;';
   if(html.split(marker).length!==2)throw Error('Expected one '+name+' build marker');
   html=html.replace(marker,()=> 'const '+name+' = '+JSON.stringify(data).replace(/</g,'\\u003c')+';');
@@ -49,3 +51,4 @@ const folder=path.join(root,textOnly?'outputs/text-only':'dist');
 fs.mkdirSync(folder, { recursive: true });
 fs.writeFileSync(path.join(folder,'index.html'),html);
 console.log('Standalone HTML verified and written to '+folder);
+
