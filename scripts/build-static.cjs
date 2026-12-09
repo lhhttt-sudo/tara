@@ -11,6 +11,9 @@ const scenes = require('./scenes.json');
 const skills = require('./skill-catalog.json');
 const thumbs = require('./sticker-thumbnails.json');
 const textOnly=process.argv.includes('--text-only');
+const visuals=textOnly?[]:require('./skill-visuals.json');
+if(!textOnly&&(visuals.length!==skills.length||visuals.some((v,i)=>v.skillId!==skills[i].id)))throw Error('Skill visual order mismatch');
+const visualData=visuals.map(item=>{const bytes=fs.readFileSync(path.join(root,'assets/skill-cards',item.file));if(createHash('sha256').update(bytes).digest('hex')!==item.sha256)throw Error('Skill artwork mismatch '+item.file);return {...item,src:'assets/skill-cards/'+item.file};});
 const stickers=textOnly?[]:require('./user-stickers.json');
 if(new Set(stickers.map(item=>item.id)).size!==stickers.length||
  stickers.some(item=>!/^data:image\/webp;base64,[A-Za-z0-9+/]+=*$/.test(item.src)))throw Error('Invalid published sticker catalog');
@@ -44,7 +47,7 @@ const artwork=textOnly?null:{
   props:Object.fromEntries(Object.entries(release.props).map(([id,file])=>[id,inline(file)]))
 };
 let html=source;
-for(const [name, data] of Object.entries({FORMAL_SKILLS:skills,ACTION_PAIRS:pairs,SCENES:scenes,RELEASE_ARTWORK:artwork,USER_STICKERS:stickers.map(withThumbnail)})){
+for(const [name, data] of Object.entries({FORMAL_SKILLS:skills,ACTION_PAIRS:pairs,SCENES:scenes,RELEASE_ARTWORK:artwork,USER_STICKERS:stickers.map(withThumbnail),SKILL_VISUALS:visualData})){
   const marker='const '+name+' = null;';
   if(html.split(marker).length!==2)throw Error('Expected one '+name+' build marker');
   html=html.replace(marker,()=> 'const '+name+' = '+JSON.stringify(data).replace(/</g,'\\u003c')+';');
@@ -56,4 +59,6 @@ for (const [i, script] of [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].en
 const folder=path.join(root,textOnly?'outputs/text-only':'dist');
 fs.mkdirSync(folder, { recursive: true });
 fs.writeFileSync(path.join(folder,'index.html'),html);
-console.log('Standalone HTML verified and written to '+folder);
+if(!textOnly){const artFolder=path.join(folder,'assets/skill-cards');fs.mkdirSync(artFolder,{recursive:true});for(const item of visuals)fs.copyFileSync(path.join(root,'assets/skill-cards',item.file),path.join(artFolder,item.file));}
+console.log('HTML and skill artwork written to '+folder);
+
