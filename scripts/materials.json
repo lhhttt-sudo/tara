@@ -1,0 +1,778 @@
+{
+  "teamFolder": [
+    {
+      "number": 1,
+      "source": "表情包/截屏2026-12-08 10.09.39.png",
+      "sha256": "8d6a4235fed293e3220668de8228a395332093132822ca962a61299c32560de5",
+      "role": "sticker",
+      "label": "不烧心的事我不干",
+      "rights": "权利待核；限本机",
+      "note": "与原预置 cook 同源，复用 ID。",
+      "id": "cook",
+      "fit": "whole",
+      "pairs": {
+        "enough": "写下一件今天已经做完的事，剩下的先别算。",
+        "desk": "合上电脑前，把桌边最近的那件东西放回去。"
+      }
+    },
+    {
+      "number": 2,
+      "source": "表情包/截屏2026-12-08 10.09.57.png",
+      "sha256": "ec815d1447f2108da3178c2873bc36df8b815f97991868ea827d2e7a8ecc4d1a",
+      "role": "sticker",
+      "label": "夏日站在街上",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m100957",
+      "fit": "whole",
+      "pairs": {
+        "invite": "发一句「天气不错，出来走十分钟？」",
+        "photo": "拍一眼今天的天，发给你想到的人。"
+      }
+    },
+    {
+      "number": 3,
+      "source": "表情包/截屏2026-12-08 10.10.13.png",
+      "sha256": "218c26ebd33149fe46dfaca2721205603663685b76f206794d577ec46a304cf8",
+      "role": "sticker",
+      "label": "天使擦眼泪",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m101013",
+      "fit": "whole",
+      "pairs": {
+        "idea": "把今天刚弄明白的一件事记下来。",
+        "start": "先在文档里写第一句，难看的也行。"
+      }
+    },
+    {
+      "number": 4,
+      "source": "表情包/截屏2026-12-08 10.10.29.png",
+      "sha256": "bf8c471676d40126ffb3d83cf13421e82707b3a87389aa7a5d21c94b0ade22b1",
+      "role": "excluded",
+      "label": "祈祷表情",
+      "rights": "肖像与来源未确认",
+      "note": "可识别真人儿童；仅列目录，不生成预览。",
+      "pairs": {
+        "thanks": "回一条具体的谢谢，说说对方哪句话帮到了你。",
+        "pause": "放下手机，慢慢呼一口气。"
+      }
+    },
+    {
+      "number": 5,
+      "source": "表情包/截屏2026-12-08 10.10.41.png",
+      "sha256": "28c6633ee70a875e5a9c9e8728fed434ff0ee3aeb955b7ef1f0a136a066ac1a9",
+      "role": "sticker",
+      "label": "我拉不出屎",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m101041",
+      "fit": "whole",
+      "pairs": {
+        "question": "挑一样天天见的小东西，想一想它为什么长这样。",
+        "enough": "记下一件今天搞定的事。其他的改天。"
+      }
+    },
+    {
+      "number": 6,
+      "source": "表情包/截屏2026-12-08 10.10.52.png",
+      "sha256": "b283d6f84161ab51e85fb74caba7523c229bb6179d8927f038955a034fece0a3",
+      "role": "sticker",
+      "label": "沙发上的小人",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m101052",
+      "fit": "cover",
+      "pairs": {
+        "pause": "找把椅子坐一会儿。十秒，不滑手机。",
+        "notice": "找找你家哪把椅子坐着最舒服。"
+      }
+    },
+    {
+      "number": 7,
+      "source": "表情包/截屏2026-12-08 10.11.02.png",
+      "sha256": "bc1b8c40bd63d9a45e3500125ddbc7e330c205b7e31395bf0c53bf5f55edb678",
+      "role": "sticker",
+      "label": "我明白了一切",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m101102",
+      "fit": "whole",
+      "pairs": {
+        "idea": "把刚想通的事写成一句话。",
+        "question": "把那句「原来如此」再追问一个为什么。"
+      }
+    },
+    {
+      "number": 8,
+      "source": "表情包/截屏2026-12-08 10.11.23.png",
+      "sha256": "46c937879650164afefc2ac59cdae701d3517620507f23a3b3625f8c4be4c621",
+      "role": "sticker",
+      "label": "老实人放手一搏",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m101123",
+      "fit": "whole",
+      "pairs": {
+        "start": "给拖着没动的东西起个文件名，然后写第一行。",
+        "invite": "把「下次约」换成「这周五有空吗？」"
+      }
+    },
+    {
+      "number": 9,
+      "source": "表情包/截屏2026-12-08 10.11.31.png",
+      "sha256": "c497c5f7a83ade76e8f455211980f1ee96a0c9bd6dbec3d110dfbfa829a5a4cc",
+      "role": "sticker",
+      "label": "你没资格管",
+      "rights": "权利待核；限本机",
+      "note": "与原预置 smug 同源，复用 ID。",
+      "id": "smug",
+      "fit": "whole",
+      "pairs": {
+        "enough": "把已经做完的那一项勾掉，今天先到这。",
+        "praise": "夸自己一件事，不用先听别人打分。"
+      }
+    },
+    {
+      "number": 10,
+      "source": "表情包/截屏2026-12-08 10.11.38.png",
+      "sha256": "719cabab94e08d215873f654185711a8e51e656b15c5f76930c4b39d1f2069bc",
+      "role": "sticker",
+      "label": "倒立比心",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m101138",
+      "fit": "whole",
+      "pairs": {
+        "praise": "想件今天做得不错的事，给自己记一分。",
+        "thanks": "把那个没发出去的谢谢补给对方。"
+      }
+    },
+    {
+      "number": 11,
+      "source": "表情包/截屏2026-12-08 10.11.49.png",
+      "sha256": "564b2d5955c2a87879031fdc1c19a44f115b59839a9fe667517cec24976872a1",
+      "role": "sticker",
+      "label": "没空忧伤·炒锅",
+      "rights": "权利待核；限本机",
+      "note": "与 24 同句，主体和场景不同。",
+      "id": "m101149",
+      "fit": "whole",
+      "pairs": {
+        "start": "挑一件能开头的小事，先做第一步。",
+        "sound": "停十秒，听听厨房以外还有什么声音。"
+      }
+    },
+    {
+      "number": 12,
+      "source": "表情包/截屏2026-12-08 10.12.21.png",
+      "sha256": "35809fd5b4affc34cdb30e0e96d20f1a53a2934c51e2d0309d62443cda5e0b3d",
+      "role": "excluded",
+      "label": "偷笑表情",
+      "rights": "肖像与来源未确认",
+      "note": "可识别真人儿童；仅列目录，不生成预览。",
+      "pairs": {
+        "photo": "拍下刚刚那个让你偷笑的细节。",
+        "hello": "翻到朋友最近一条动态，回一句你真心想说的话。"
+      }
+    },
+    {
+      "number": 13,
+      "source": "表情包/截屏2026-12-08 10.12.35.png",
+      "sha256": "a0aede9978a135bcf7ea7aacb9eba7de88fee86c480c47a10abdd04f15df8b9b",
+      "role": "excluded",
+      "label": "斜眼表情",
+      "rights": "肖像与来源未确认",
+      "note": "可识别真人儿童；仅列目录，不生成预览。",
+      "pairs": {
+        "question": "指一个看着有点怪的小东西，想想设计它的人图什么。",
+        "listen": "等对方说完，再问一句「后来呢？」"
+      }
+    },
+    {
+      "number": 14,
+      "source": "表情包/截屏2026-12-08 10.12.58.png",
+      "sha256": "666a021b6653d7fc475c80d4badcd388fd1aaf7c08b3da48cf78d8355f520a99",
+      "role": "excluded",
+      "label": "我爱被被",
+      "rights": "肖像与来源未确认",
+      "note": "可识别真人儿童；仅列目录，不生成预览。",
+      "pairs": {
+        "pause": "盖好被子，给自己十秒不看屏幕。",
+        "notice": "找一样手边摸起来舒服的东西。"
+      }
+    },
+    {
+      "number": 15,
+      "source": "表情包/截屏2026-12-08 10.13.13.png",
+      "sha256": "1ae56991582e0f00c9ec846d3d8dea5aa9ddb49482cefa97e4d309f22a47a532",
+      "role": "excluded",
+      "label": "酸奶跟葱",
+      "rights": "肖像与来源未确认",
+      "note": "可识别真人儿童；仅列目录，不生成预览。",
+      "pairs": {
+        "photo": "拍下眼前两件放在一起有点好笑的东西。",
+        "question": "挑一件包装看着古怪的东西，猜猜为什么这么做。"
+      }
+    },
+    {
+      "number": 16,
+      "source": "表情包/截屏2026-12-08 10.13.41.png",
+      "sha256": "5846a3bd45a07c0b921a54c229151844fc1812bdeceab5ce7e5d8bb2e8a5d711",
+      "role": "sticker",
+      "label": "认真上课",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m101341",
+      "fit": "whole",
+      "pairs": {
+        "desk": "先把桌上最近的东西归位，别收拾整张桌。",
+        "start": "翻到要看的那一页，在便签上写下先读哪一段。"
+      }
+    },
+    {
+      "number": 17,
+      "source": "表情包/截屏2026-12-08 10.13.51.png",
+      "sha256": "7b3a633e64cf8f7250bb821ca5d5ff14f78609c567b6dca97d3fcfec6c497f30",
+      "role": "sticker",
+      "label": "问题不大",
+      "rights": "权利待核；限本机",
+      "note": "与原预置 rice 同源，复用 ID。",
+      "id": "rice",
+      "fit": "whole",
+      "pairs": {
+        "pause": "先喝口水，慢慢呼一口气再回来。",
+        "enough": "写下一件已经做完的事。其他的先放着。"
+      }
+    },
+    {
+      "number": 18,
+      "source": "表情包/截屏2026-12-08 10.14.06.png",
+      "sha256": "5b3dffee2aa98045e3a647373b7ca82f94dc48727a6158a5eba532318dffa70a",
+      "role": "sticker",
+      "label": "纯挂机",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m101406",
+      "fit": "whole",
+      "pairs": {
+        "enough": "写下一件今天真做完了的事，打个勾。",
+        "idea": "把今天唯一记住的一句话记下来。"
+      }
+    },
+    {
+      "number": 19,
+      "source": "表情包/截屏2026-12-08 10.14.26.png",
+      "sha256": "e0c700ca9c29e5ffe45bb8ed10c34e2afd07dd7ae3c1601eaa8b221583637aae",
+      "role": "sticker",
+      "label": "神你会拯救我吗",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m101426",
+      "fit": "whole",
+      "pairs": {
+        "thanks": "发条消息，谢一谢上次给你救场的人。",
+        "start": "把最犯愁的事拆到只剩第一步，写下来。"
+      }
+    },
+    {
+      "number": 20,
+      "source": "表情包/截屏2026-12-08 10.14.38.png",
+      "sha256": "3fccab1c39122c6a8eaffa07a9947838c5fb1cc08ca850dd4eb15615a999a529",
+      "role": "sticker",
+      "label": "Passion!",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m101438",
+      "fit": "whole",
+      "pairs": {
+        "praise": "夸夸今天那个肯举手的自己。",
+        "start": "趁这股劲还在，把第一步写下来。"
+      }
+    },
+    {
+      "number": 21,
+      "source": "表情包/截屏2026-12-08 10.14.53.png",
+      "sha256": "826f1cc4c1d1e66841acb523a245c75065d64f7de501ff8bab1ce84216ed9509",
+      "role": "sticker",
+      "label": "企鹅的饭桌",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m101453",
+      "fit": "whole",
+      "pairs": {
+        "notice": "低头看一眼今天的饭，挑一个你真喜欢的味道。",
+        "sound": "放下手机十秒，听听吃饭的地方有什么声儿。"
+      }
+    },
+    {
+      "number": 22,
+      "source": "表情包/截屏2026-12-08 10.15.17.png",
+      "sha256": "a6bd4d0c12be42ef2fd546f2fd704f07381e5ee96d0ad49c26ceb217b848f4cb",
+      "role": "sticker",
+      "label": "这就破防啦",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m101517",
+      "fit": "whole",
+      "pairs": {
+        "listen": "朋友说起糟心事时，先听完，再问后来呢。",
+        "thanks": "谢谢那个听你讲完、没急着给建议的人。"
+      }
+    },
+    {
+      "number": 23,
+      "source": "表情包/截屏2026-12-08 10.15.44.png",
+      "sha256": "e65569fcf83547da00f405477913ddd30b479c738084bb924f39a99a80ab364e",
+      "role": "sticker",
+      "label": "似乎有些触动",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m101544",
+      "fit": "whole",
+      "pairs": {
+        "notice": "找一件刚刚让你心里软一下的小事。",
+        "future": "把这一刻写成一句话，留给明年的自己。"
+      }
+    },
+    {
+      "number": 24,
+      "source": "表情包/截屏2026-12-08 10.16.08.png",
+      "sha256": "69af00f624be298951c8c8702e63dc09b5c0acccccdbfb5b4dd14c7a1b6bce2d",
+      "role": "sticker",
+      "label": "没空忧伤·火焰",
+      "rights": "权利待核；限本机",
+      "note": "与 11 同句，主体和场景不同。",
+      "id": "m101608",
+      "fit": "whole",
+      "pairs": {
+        "start": "手上再忙也只先做一步。挑好，写下来。",
+        "photo": "拍一件你忙到一半还忍不住想笑的东西。"
+      }
+    },
+    {
+      "number": 25,
+      "source": "表情包/截屏2026-12-08 10.16.25.png",
+      "sha256": "97a6a5b22ec13d3633a4cba3bf3582748a6379be679c449e9081779e8117390f",
+      "role": "sticker",
+      "label": "此人有上岸之相",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m101625",
+      "fit": "whole",
+      "pairs": {
+        "praise": "把今天过掉的一关记下来，给自己点个赞。",
+        "desk": "把手边最近的一件东西放回原位，再开下一局。"
+      }
+    },
+    {
+      "number": 26,
+      "source": "表情包/截屏2026-12-08 10.16.33.png",
+      "sha256": "a960b37eac74582b83697887a49a0014f6975b3005972f230fbfba01ae52bd98",
+      "role": "sticker",
+      "label": "猫猫太阳",
+      "rights": "权利待核；限本机",
+      "note": "与原预置 burn 同源，复用 ID。保留下缘花和天空。",
+      "id": "burn",
+      "fit": "whole",
+      "pairs": {
+        "notice": "往窗外看一眼，找一样今天光照得好看的东西。",
+        "color": "找三样你身边同一种黄的东西。"
+      }
+    },
+    {
+      "number": 27,
+      "source": "表情包/截屏2026-12-08 10.16.44.png",
+      "sha256": "eec70380ec32e80b54f570307d96265adaf8e8a93fbf1c2017132a5e2892a8d2",
+      "role": "sticker",
+      "label": "焦虑的烤鸡",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m101644",
+      "fit": "whole",
+      "pairs": {
+        "pause": "暂停十秒，慢慢呼一口气。",
+        "thanks": "把谢谢发给那个能逗你笑的人，说说是哪次。"
+      }
+    },
+    {
+      "number": 28,
+      "source": "表情包/截屏2026-12-08 10.20.42.png",
+      "sha256": "0c4f3cd0ea874629ceb1f537cf18d4737c815eb0edb462fe696b86ef7b1c027e",
+      "role": "sticker",
+      "label": "橘色表情",
+      "rights": "权利待核；限本机",
+      "note": "与原预置 eat 同源，复用 ID。",
+      "id": "eat",
+      "fit": "cover",
+      "pairs": {
+        "color": "找三样橘色的东西，凑一组看看。",
+        "photo": "拍一件看着就像在翻白眼的东西。"
+      }
+    },
+    {
+      "number": 29,
+      "source": "表情包/截屏2026-12-08 10.20.53.png",
+      "sha256": "65ea736f1e865163b5a5af830c5a628d9321583e2b0ae98d552dcbb39957fd97",
+      "role": "sticker",
+      "label": "睡着的橘色小人",
+      "rights": "权利待核；限本机",
+      "note": "与 28、30 同角色，睡姿构图不同。",
+      "id": "m102053",
+      "fit": "cover",
+      "pairs": {
+        "enough": "写一件今天已做完的事，收工。",
+        "pause": "把手机放远一点，慢慢呼一口气。"
+      }
+    },
+    {
+      "number": 30,
+      "source": "表情包/截屏2026-12-08 10.21.22.png",
+      "sha256": "8b769744670d2c1bed186dafb9722e7566029238c0f5842cf9ebb1317a60aa04",
+      "role": "sticker",
+      "label": "被窝里的橘色小人",
+      "rights": "权利待核；限本机",
+      "note": "与 28、29 同角色，原图较高，保留整幅。",
+      "id": "m102122",
+      "fit": "whole",
+      "pairs": {
+        "pause": "闭眼十秒，再决定要不要继续忙。",
+        "notice": "找一样你一碰就想放松的东西。"
+      }
+    },
+    {
+      "number": 31,
+      "source": "表情包/截屏2026-12-08 10.21.46.png",
+      "sha256": "c303760a059b47f01fc17dc520edfe84ef48c175318f1ee648384a6c621548a8",
+      "role": "sticker",
+      "label": "关于肚子",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m102146",
+      "fit": "whole",
+      "pairs": {
+        "start": "把你一直不敢开头的事，先写成一句。",
+        "invite": "给想见的人发一句：「这周有空走走吗？」"
+      }
+    },
+    {
+      "number": 32,
+      "source": "表情包/截屏2026-12-08 10.22.07.png",
+      "sha256": "1ef5cbbdd3fe37964f3d0ef07d3f719ffea801f6124e88dc80e02f08e99f34d0",
+      "role": "sticker",
+      "label": "一起比耶",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m102207",
+      "fit": "cover",
+      "pairs": {
+        "praise": "挑一件今天挺不错的事，给自己比个耶。",
+        "thanks": "发一句谢谢，点名对方做的那件事。"
+      }
+    },
+    {
+      "number": 33,
+      "source": "表情包/截屏2026-12-08 10.22.35.png",
+      "sha256": "4e870668326207fa230fcd0b24ccc717b3e94808b1366b0908ed9473b89aa36a",
+      "role": "sticker",
+      "label": "喝茶的线稿人",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m102235",
+      "fit": "whole",
+      "pairs": {
+        "idea": "从今天打开过的东西里，留一条真的有用的笔记。",
+        "desk": "把手离鼠标后最先碰到的那件东西归位。"
+      }
+    },
+    {
+      "number": 34,
+      "source": "表情包/截屏2026-12-08 10.22.49.png",
+      "sha256": "606e38d176a4c67a06cc776d1fcafdd0696fd0d380eadab73252467b25f805f5",
+      "role": "sticker",
+      "label": "举手的猫",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m102249",
+      "fit": "cover",
+      "pairs": {
+        "question": "挑一个手边东西，想问设计它的人什么。",
+        "start": "把脑中第一个主意写下来，先别给它打分。"
+      }
+    },
+    {
+      "number": 35,
+      "source": "表情包/截屏2026-12-08 10.23.03.png",
+      "sha256": "ce0e0afc1438256dfa7210f19a0f1d82d6d5965aab271b72cf2605cbbca0fda2",
+      "role": "excluded",
+      "label": "困惑表情",
+      "rights": "肖像与来源未确认",
+      "note": "可识别真人儿童；仅列目录，不生成预览。",
+      "pairs": {
+        "notice": "留意一个今天没预料到的小细节。",
+        "question": "遇到「啊？」的事时，给它写下一个想问的为什么。"
+      }
+    },
+    {
+      "number": 36,
+      "source": "表情包/截屏2026-12-08 10.23.11.png",
+      "sha256": "c0f9121d5e1b249a81fefbfc9e245709888082beb3d70fd61c74ed07e674c5b5",
+      "role": "excluded",
+      "label": "举玩具的表情",
+      "rights": "肖像与来源未确认",
+      "note": "可识别的真人儿童，含玩具状物件。仅列目录，不生成预览。",
+      "pairs": {
+        "desk": "把手边最近的东西放回原位。",
+        "question": "看看经常用的一个东西，想想它为什么是这个形状。"
+      }
+    },
+    {
+      "number": 37,
+      "source": "表情包/截屏2026-12-08 10.23.20.png",
+      "sha256": "12ce21eabb2ec3ce72a2b33ff36a795152b7139a31aacfed963eb94b24ecc9f0",
+      "role": "sticker",
+      "label": "纯过日子的人",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m102320",
+      "fit": "whole",
+      "pairs": {
+        "pause": "把手机放下，认真喝完这一口。",
+        "notice": "找一样今天吃过、想改天再吃的东西。"
+      }
+    },
+    {
+      "number": 38,
+      "source": "表情包/截屏2026-12-08 10.23.33.png",
+      "sha256": "b0685c02939d9441bb1b86313ac769ea63319cf4952313ef2cd0aa1f84901bff",
+      "role": "sticker",
+      "label": "从草地跳起来",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m102333",
+      "fit": "whole",
+      "pairs": {
+        "invite": "问一个朋友：「饭后要不要走一小圈？」",
+        "sound": "站到窗边十秒，数数外面有几种声音。"
+      }
+    },
+    {
+      "number": 39,
+      "source": "表情包/截屏2026-12-08 10.24.03.png",
+      "sha256": "ab7603aec774d2d2e1df6b20f6d0eca32d5afb155b1e8de4c84ce184dfefbb27",
+      "role": "sticker",
+      "label": "被电子设备包围",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m102403",
+      "fit": "whole",
+      "pairs": {
+        "desk": "只把离你最近的那件东西放回去。",
+        "enough": "从待办里圈出已做好的那件，先认这份忙。"
+      }
+    },
+    {
+      "number": 40,
+      "source": "表情包/截屏2026-12-08 10.26.14.png",
+      "sha256": "28b0fdb9103f2d9ed86e374124c565ffeda3cb1f15d9025bd1cfd2872495cc67",
+      "role": "sticker",
+      "label": "那些打不死我的",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m102614",
+      "fit": "whole",
+      "pairs": {
+        "enough": "想想今天已经撑过去的一件事，写下来。",
+        "pause": "放下手边东西，十秒不回任何消息。"
+      }
+    },
+    {
+      "number": 41,
+      "source": "表情包/截屏2026-12-08 10.26.24.png",
+      "sha256": "551dd8a357a4ace98c94846f6cadc67b1957efe8666b63ba1013c0913a579beb",
+      "role": "excluded",
+      "label": "一箱表情",
+      "rights": "肖像与来源未确认",
+      "note": "可识别真人儿童；仅列目录，不生成预览。",
+      "pairs": {
+        "hello": "翻到一个朋友最近的动态，回一个你真注意到的细节。",
+        "invite": "问一个想见的人周末要不要出来走走。"
+      }
+    },
+    {
+      "number": 42,
+      "source": "表情包/截屏2026-12-08 10.26.40.png",
+      "sha256": "b28d5e1a8af81075e5179537670417ba3165eed0a406d17e738037d1a7668309",
+      "role": "sticker",
+      "label": "该用户很吃压力",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m102640",
+      "fit": "whole",
+      "pairs": {
+        "pause": "放下手机，把这一口气慢慢呼完。",
+        "desk": "把一件挤在桌上的东西挪回它该去的地方。"
+      }
+    },
+    {
+      "number": 43,
+      "source": "表情包/截屏2026-12-08 10.26.46.png",
+      "sha256": "4e7a17976ceb9ba84d080ce2a0f01cc4b76f2fa36dbfe33235128b24619f3144",
+      "role": "sticker",
+      "label": "我有的是力气和手段",
+      "rights": "团队提供的真人表情；公开权利未核，限受控候选",
+      "note": "成人影视式画面，按普通团队表情使用；未进入可公开构建。",
+      "pairs": {
+        "praise": "写一句夸自己的话，挑一件有凭有据的小事。",
+        "start": "你想做的那件事，先把第一步写下来。"
+      },
+      "id": "m102646",
+      "fit": "whole"
+    },
+    {
+      "number": 44,
+      "source": "表情包/截屏2026-12-08 10.26.54.png",
+      "sha256": "2c3bb49e41150f62d72690f8d4a98f4327a90b46ffa244697109fde46262f935",
+      "role": "sticker",
+      "label": "思来想去",
+      "rights": "权利待核；限本机",
+      "note": "与原预置 afk 同源，复用 ID。与 49 的窗景相似，动物和原字不同。",
+      "id": "afk",
+      "fit": "whole",
+      "pairs": {
+        "sound": "先不想了。听十秒窗外有什么声儿。",
+        "notice": "往窗外看一眼，挑一个平时没留意的角落。"
+      }
+    },
+    {
+      "number": 45,
+      "source": "表情包/截屏2026-12-08 10.27.04.png",
+      "sha256": "559813e4a71fe46829f44491fca489c65d34e9eaade37be882488967efddd676",
+      "role": "sticker",
+      "label": "放松一下",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m102704",
+      "fit": "whole",
+      "pairs": {
+        "pause": "先停十秒，手上那件事放一放。",
+        "enough": "记下今天的一件已完成，留一点时间给自己。"
+      }
+    },
+    {
+      "number": 46,
+      "source": "表情包/截屏2026-12-08 10.27.13.png",
+      "sha256": "0d98557af03c7b0614ef78a25995207747e4fcc7de949ec7f196ff6ebaaf6783",
+      "role": "sticker",
+      "label": "戴奖牌的小人",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m102713",
+      "fit": "whole",
+      "pairs": {
+        "desk": "拿起手边的东西，把它放回它该在的位置。",
+        "question": "挑一件每天都在用的东西，想想它为什么做成这样。"
+      }
+    },
+    {
+      "number": 47,
+      "source": "表情包/截屏2026-12-08 10.27.34.png",
+      "sha256": "23b7391e0203d8983be0055725c6f3b413337b51b747f636c7d174a65b377acc",
+      "role": "sticker",
+      "label": "今天暴食",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m102734",
+      "fit": "whole",
+      "pairs": {
+        "notice": "想起今天最好吃的一口，记住它是什么。",
+        "photo": "拍下今天餐桌上你最想给朋友看的一道菜。"
+      }
+    },
+    {
+      "number": 48,
+      "source": "表情包/截屏2026-12-08 10.27.41.png",
+      "sha256": "750157a7a12698499a1a72a42f6a597181bc8947831909b053b94802e43dacf8",
+      "role": "sticker",
+      "label": "饿到啃桌",
+      "rights": "权利待核；限本机",
+      "note": "",
+      "id": "m102741",
+      "fit": "whole",
+      "pairs": {
+        "photo": "拍件你现在看了就想笑的东西，别等它摆好。",
+        "pause": "先放下手里的事，慢慢呼一口气。"
+      }
+    },
+    {
+      "number": 49,
+      "source": "表情包/截屏2026-12-08 10.27.48.png",
+      "sha256": "0acd03da8cc606d0b2b309f5e711a78f709a085d23f53c0a1992dfc758310f1e",
+      "role": "sticker",
+      "label": "拌饭总比困难多",
+      "rights": "权利待核；限本机",
+      "note": "与 44 窗景相似，主体、文字与横向构图不同。",
+      "id": "m102748",
+      "fit": "whole",
+      "pairs": {
+        "pause": "先吃一口饭，再处理手边那件事。",
+        "photo": "拍下眼前一个让你笑的细节，比如这碗拌饭。"
+      }
+    },
+    {
+      "number": 50,
+      "source": "47b2d2ad86c15066a670115738230a0a.jpg",
+      "sha256": "e1dbdae9385ef9af7706c4e9bbec4a41115fb8b3df76f47957f95197b1df9bb2",
+      "role": "envelope",
+      "label": "信封几何素材",
+      "rights": "权利待核；限本机",
+      "note": "原图右下信封裁片，用于本机来信。"
+    },
+    {
+      "number": 51,
+      "source": "b0ad55849f0dfad2c38594887eaf9196.jpg",
+      "sha256": "789a6150339de07cac007c3d6fb067a8672ba46330c42470cc724af81831e2fc",
+      "role": "reference",
+      "label": "抽出明信片参考",
+      "rights": "权利待核；限本机",
+      "note": "画面含第三方水印，核对构图；不进入构建。"
+    },
+    {
+      "number": 52,
+      "source": "ed7f99066a16cf23877f2d571956a2a0.jpg",
+      "sha256": "f2189ad998f89b7db10afb3f4bb6456faae1f7b6bf0dc9e06428d321d3c3e2f8",
+      "role": "wax",
+      "label": "真火漆印样",
+      "rights": "权利待核；限本机",
+      "note": "原图左上绿色火漆去背景，用于本机来信。"
+    }
+  ],
+  "addOns": [
+    {
+      "source": "cat.webp",
+      "sha256": "e71a54b7aaab4d00685647f9b1593921a77593a5d897d76a89c5ba2d6bc54402",
+      "id": "cat",
+      "label": "小猫下班",
+      "fit": "cutout",
+      "rights": "既有派生素材；权利待核；限本机",
+      "peek": true,
+      "key": "下班",
+      "pairs": {
+        "enough": "写下今天已经做完的一件事。写完就收工。",
+        "desk": "收工前，把桌边最近的东西放回去。"
+      }
+    },
+    {
+      "source": "sip.webp",
+      "sha256": "fa03b2e7b593cf54792c0f08219838e6c92b00736b74c717a13bdbf86148128a",
+      "id": "sip",
+      "label": "休息一下",
+      "fit": "cutout",
+      "rights": "既有派生素材；权利待核；限本机",
+      "pairs": {
+        "pause": "把手里的东西放下，喝一口水，慢慢呼气。",
+        "listen": "等朋友喝完那口水，把话说完，再问一句『后来呢？』。"
+      }
+    }
+  ]
+}

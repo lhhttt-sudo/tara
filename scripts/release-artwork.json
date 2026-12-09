@@ -1,0 +1,57 @@
+{
+  "stickers": [
+    {
+      "id": "lamp",
+      "file": "lamp.webp",
+      "fit": "cutout",
+      "label": "桌灯",
+      "pairs": {
+        "start": "先在文档里写第一句，难看的也行。",
+        "tara-knowledge": "把今天刚弄明白的一件事记下来。"
+      },
+      "width": 900,
+      "height": 690
+    },
+    {
+      "id": "weather",
+      "file": "weather.webp",
+      "fit": "whole",
+      "label": "今日天气",
+      "pairs": {
+        "invite": "发一句「天气不错，出来走十分钟？」",
+        "photo": "拍一眼今天的天，发给你想到的人。"
+      },
+      "width": 1060,
+      "height": 529
+    },
+    {
+      "id": "return-bird",
+      "file": "reply-pigeon.webp",
+      "fit": "cutout",
+      "label": "回信鸽",
+      "pairs": {
+        "thanks": "回一条具体的谢谢，说说对方哪句话帮到了你。"
+      },
+      "width": 640,
+      "height": 427
+    }
+  ],
+  "props": {
+    "offwork-key": "offwork-key.webp",
+    "reply-pigeon": "reply-pigeon.webp",
+    "kitchen-timer": "kitchen-timer.webp",
+    "instant-camera": "instant-camera.webp",
+    "memo-check": "memo-check.webp",
+    "color-swatches": "color-swatches.webp"
+  },
+  "sha256": {
+    "memo-check.webp": "dd5b48879fb3742f6503a95c3ce49da679684fb5edc1b136173defbb61a4063a",
+    "reply-pigeon.webp": "3890069873a10513e0d9c18452c357d6f1389cfffac05ceebb18deb02d1cae1d",
+    "color-swatches.webp": "f7b3cd3f6f4b151ac559316f3e27084c03ebe7fd3944d9dc7d5ec8f9ac88a0d6",
+    "instant-camera.webp": "1d6049ed774f254f14d9cfbe297acc5b36cf268ee410a0eec8b738bb25466617",
+    "weather.webp": "d300f7322e3b7e6fa1346c612a6173bfecedb481eec6b6eeeebf9ed844c77773",
+    "kitchen-timer.webp": "fccb17341e2881e9142b29dcfecfef4f0032f6c0866ce5174be72f5b3515be85",
+    "lamp.webp": "62093b91a81735cdb1be521cdd48b0cd02fdf4efb5eb6d644fa2d408c22de418",
+    "offwork-key.webp": "11d87f86c944ff61faf5cbe63f127f6d7b5d9ba2d3dc74e56b4c7ea016124370"
+  }
+}

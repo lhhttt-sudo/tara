@@ -48,11 +48,19 @@
 
 修改源码后，在项目目录运行 `node scripts/build-static.cjs`，校验内联 JS 并生成 `dist/index.html`。`.openai/hosting.json` 关联当前 Sites 站点，`dist/` 为发布目录。发布归档不包含被忽略的 `artifacts/` 验证材料。
 
+默认分享构建只含经核对的原创图和道具。工作簿的 15 张正式卡在 `scripts/skill-catalog.json`，旧卡保留在源码的 `LEGACY_SKILLS` 中。弱网纯字版由 `node scripts/build-static.cjs --text-only` 输出到 `outputs/text-only/`。
+
+团队素材的用途、许可状态与行动配对记录在 `scripts/materials.json`。在装有 Pillow 的团队电脑上先运行静态构建，再用 `python3 scripts/build-local.py --team <团队素材目录> --add-ons <本机透明主体目录> --output <仓库外的 HTML 路径>` 生成全素材版。透明主体目录使用清单中的 `cat.webp` 和 `sip.webp`。全素材 HTML 和导出图保存在受控目录。
+
+以 `node scripts/serve-preview.cjs <本机私网 IPv4> 49637` 提供原创分享版的同网 HTTP 验证。全素材测试时，构建命令指定 `--local-test-origin http://<本机私网 IPv4>:49638`，服务命令为 `node scripts/serve-preview.cjs <本机私网 IPv4> 49638 <全素材 HTML>`。该服务只响应本机同一网卡地址发来的请求。全素材的获批托管使用 `--share-origin` 匹配有访问控制的 HTTPS 地址。
+
+已有 Playwright 和 Chrome 时，用 `node scripts/check-matrix.cjs <构建 HTML 或真实 HTTP 地址> <本机验收目录>` 批量验收。通过 `TARA_PLAYWRIGHT` 可指定现有 Playwright 模块。默认保存各素材的代表性来信和回赠图。设置 `TARA_LEGACY_SCENES=1` 可追加有配对场景的旧 ID，`TARA_KEEP_ALL=1` 可保存每一组真实 PNG。
+
 建议分工：
 
 | 模块 | 位置 | 可修改内容 |
 | --- | --- | --- |
-| Skill 内容 | `index.html` 中 `SKILLS` | 保持 `id` 稳定，替换名称、分类、简介、行动与真实出处 |
+| Skill 内容 | `scripts/skill-catalog.json` | 保持 `id` 稳定，更新正式名称、分类、简介、行动与署名 |
 | 隐藏技能 | `EGGS` | 小坎及对应示例彩蛋 |
 | 祝福推荐 | `WISHES` | 可点选的祝福句 |
 | 视觉皮肤 | 顶部 `<style>` 的 CSS 变量与组件样式 | 替换颜色、排版；后续接入树、猫狗素材 |

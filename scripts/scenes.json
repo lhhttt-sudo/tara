@@ -1,0 +1,386 @@
+{
+  "cook/enough": {
+    "prop": "memo-check",
+    "motion": "stamp"
+  },
+  "cook/desk": {
+    "prop": "memo-check",
+    "motion": "stamp"
+  },
+  "m100957/invite": {
+    "prop": "reply-pigeon",
+    "motion": "slide"
+  },
+  "m100957/photo": {
+    "prop": "instant-camera",
+    "motion": "focus"
+  },
+  "m101013/idea": {
+    "prop": "memo-check",
+    "motion": "slide"
+  },
+  "m101013/start": {
+    "prop": "memo-check",
+    "motion": "flick"
+  },
+  "m101041/question": {
+    "prop": "memo-check",
+    "motion": "slide"
+  },
+  "m101041/enough": {
+    "prop": "memo-check",
+    "motion": "stamp"
+  },
+  "m101052/pause": {
+    "prop": "kitchen-timer",
+    "motion": "tilt"
+  },
+  "m101052/notice": {
+    "prop": "instant-camera",
+    "motion": "focus"
+  },
+  "m101102/idea": {
+    "prop": "memo-check",
+    "motion": "slide"
+  },
+  "m101102/question": {
+    "prop": "memo-check",
+    "motion": "slide"
+  },
+  "m101123/start": {
+    "prop": "memo-check",
+    "motion": "flick"
+  },
+  "m101123/invite": {
+    "prop": "reply-pigeon",
+    "motion": "slide"
+  },
+  "smug/enough": {
+    "prop": "memo-check",
+    "motion": "stamp"
+  },
+  "smug/praise": {
+    "prop": "memo-check",
+    "motion": "stamp"
+  },
+  "m101138/praise": {
+    "prop": "memo-check",
+    "motion": "stamp"
+  },
+  "m101138/thanks": {
+    "prop": "reply-pigeon",
+    "motion": "slide"
+  },
+  "m101149/start": {
+    "prop": "memo-check",
+    "motion": "flick"
+  },
+  "m101149/sound": {
+    "prop": "kitchen-timer",
+    "motion": "tilt"
+  },
+  "m101341/desk": {
+    "prop": "memo-check",
+    "motion": "stamp"
+  },
+  "m101341/start": {
+    "prop": "memo-check",
+    "motion": "flick"
+  },
+  "rice/pause": {
+    "prop": "kitchen-timer",
+    "motion": "tilt"
+  },
+  "rice/enough": {
+    "prop": "memo-check",
+    "motion": "stamp"
+  },
+  "m101406/enough": {
+    "prop": "memo-check",
+    "motion": "stamp"
+  },
+  "m101406/idea": {
+    "prop": "memo-check",
+    "motion": "slide"
+  },
+  "m101426/thanks": {
+    "prop": "reply-pigeon",
+    "motion": "slide"
+  },
+  "m101426/start": {
+    "prop": "memo-check",
+    "motion": "flick"
+  },
+  "m101438/praise": {
+    "prop": "memo-check",
+    "motion": "stamp"
+  },
+  "m101438/start": {
+    "prop": "memo-check",
+    "motion": "flick"
+  },
+  "m101453/notice": {
+    "prop": "instant-camera",
+    "motion": "focus"
+  },
+  "m101453/sound": {
+    "prop": "kitchen-timer",
+    "motion": "tilt"
+  },
+  "m101517/listen": {
+    "prop": "kitchen-timer",
+    "motion": "tilt"
+  },
+  "m101517/thanks": {
+    "prop": "reply-pigeon",
+    "motion": "slide"
+  },
+  "m101544/notice": {
+    "prop": "instant-camera",
+    "motion": "focus"
+  },
+  "m101544/future": {
+    "prop": "reply-pigeon",
+    "motion": "slide"
+  },
+  "m101608/start": {
+    "prop": "memo-check",
+    "motion": "flick"
+  },
+  "m101608/photo": {
+    "prop": "instant-camera",
+    "motion": "focus"
+  },
+  "m101625/praise": {
+    "prop": "memo-check",
+    "motion": "stamp"
+  },
+  "m101625/desk": {
+    "prop": "memo-check",
+    "motion": "stamp"
+  },
+  "burn/notice": {
+    "prop": "instant-camera",
+    "motion": "focus"
+  },
+  "burn/color": {
+    "prop": "color-swatches",
+    "motion": "fan"
+  },
+  "m101644/pause": {
+    "prop": "kitchen-timer",
+    "motion": "tilt"
+  },
+  "m101644/thanks": {
+    "prop": "reply-pigeon",
+    "motion": "slide"
+  },
+  "eat/color": {
+    "prop": "color-swatches",
+    "motion": "fan"
+  },
+  "eat/photo": {
+    "prop": "instant-camera",
+    "motion": "focus"
+  },
+  "m102053/enough": {
+    "prop": "memo-check",
+    "motion": "stamp"
+  },
+  "m102053/pause": {
+    "prop": "kitchen-timer",
+    "motion": "tilt"
+  },
+  "m102122/pause": {
+    "prop": "kitchen-timer",
+    "motion": "tilt"
+  },
+  "m102122/notice": {
+    "prop": "instant-camera",
+    "motion": "focus"
+  },
+  "m102146/start": {
+    "prop": "memo-check",
+    "motion": "flick"
+  },
+  "m102146/invite": {
+    "prop": "reply-pigeon",
+    "motion": "slide"
+  },
+  "m102207/praise": {
+    "prop": "memo-check",
+    "motion": "stamp"
+  },
+  "m102207/thanks": {
+    "prop": "reply-pigeon",
+    "motion": "slide"
+  },
+  "m102235/idea": {
+    "prop": "memo-check",
+    "motion": "slide"
+  },
+  "m102235/desk": {
+    "prop": "memo-check",
+    "motion": "stamp"
+  },
+  "m102249/question": {
+    "prop": "memo-check",
+    "motion": "slide"
+  },
+  "m102249/start": {
+    "prop": "memo-check",
+    "motion": "flick"
+  },
+  "m102320/pause": {
+    "prop": "kitchen-timer",
+    "motion": "tilt"
+  },
+  "m102320/notice": {
+    "prop": "instant-camera",
+    "motion": "focus"
+  },
+  "m102333/invite": {
+    "prop": "reply-pigeon",
+    "motion": "slide"
+  },
+  "m102333/sound": {
+    "prop": "kitchen-timer",
+    "motion": "tilt"
+  },
+  "m102403/desk": {
+    "prop": "memo-check",
+    "motion": "stamp"
+  },
+  "m102403/enough": {
+    "prop": "memo-check",
+    "motion": "stamp"
+  },
+  "m102614/enough": {
+    "prop": "memo-check",
+    "motion": "stamp"
+  },
+  "m102614/pause": {
+    "prop": "kitchen-timer",
+    "motion": "tilt"
+  },
+  "m102640/pause": {
+    "prop": "kitchen-timer",
+    "motion": "tilt"
+  },
+  "m102640/desk": {
+    "prop": "memo-check",
+    "motion": "stamp"
+  },
+  "m102646/praise": {
+    "prop": "memo-check",
+    "motion": "stamp"
+  },
+  "m102646/start": {
+    "prop": "memo-check",
+    "motion": "flick"
+  },
+  "afk/sound": {
+    "prop": "kitchen-timer",
+    "motion": "tilt"
+  },
+  "afk/notice": {
+    "prop": "instant-camera",
+    "motion": "focus"
+  },
+  "m102704/pause": {
+    "prop": "kitchen-timer",
+    "motion": "tilt"
+  },
+  "m102704/enough": {
+    "prop": "memo-check",
+    "motion": "stamp"
+  },
+  "m102713/desk": {
+    "prop": "memo-check",
+    "motion": "stamp"
+  },
+  "m102713/question": {
+    "prop": "memo-check",
+    "motion": "slide"
+  },
+  "m102734/notice": {
+    "prop": "instant-camera",
+    "motion": "focus"
+  },
+  "m102734/photo": {
+    "prop": "instant-camera",
+    "motion": "focus"
+  },
+  "m102741/photo": {
+    "prop": "instant-camera",
+    "motion": "focus"
+  },
+  "m102741/pause": {
+    "prop": "kitchen-timer",
+    "motion": "tilt"
+  },
+  "m102748/pause": {
+    "prop": "kitchen-timer",
+    "motion": "tilt"
+  },
+  "m102748/photo": {
+    "prop": "instant-camera",
+    "motion": "focus"
+  },
+  "cat/enough": {
+    "prop": "offwork-key",
+    "motion": "flick"
+  },
+  "sip/pause": {
+    "prop": "kitchen-timer",
+    "motion": "tilt"
+  },
+  "lamp/start": {
+    "prop": "memo-check",
+    "motion": "flick"
+  },
+  "weather/photo": {
+    "prop": "instant-camera",
+    "motion": "focus"
+  },
+  "weather/invite": {
+    "prop": "reply-pigeon",
+    "motion": "slide"
+  },
+  "cat/tara-first-internship": {
+    "prop": "offwork-key",
+    "motion": "flick"
+  },
+  "lamp/tara-knowledge": {
+    "prop": "memo-check",
+    "motion": "flick"
+  },
+  "weather/tara-balcony": {
+    "prop": "instant-camera",
+    "motion": "focus"
+  },
+  "weather/tara-campus-dating": {
+    "prop": "reply-pigeon",
+    "motion": "slide"
+  },
+  "burn/tara-balcony": {
+    "prop": "instant-camera",
+    "motion": "focus"
+  },
+  "m102053/tara-sleep": {
+    "prop": "kitchen-timer",
+    "motion": "tilt"
+  },
+  "m102122/tara-sleep": {
+    "prop": "kitchen-timer",
+    "motion": "tilt"
+  },
+  "m101149/tara-tomato-eggs": {
+    "prop": "memo-check",
+    "motion": "slide"
+  },
+  "m101608/tara-tomato-eggs": {
+    "prop": "memo-check",
+    "motion": "slide"
+  }
+}

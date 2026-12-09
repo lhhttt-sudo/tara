@@ -1,0 +1,122 @@
+[
+  {
+    "id": "tara-knowledge",
+    "name": "建立个人知识库",
+    "cat": "做点小事",
+    "desc": "把 AI 对话、学习与工作中的想法，慢慢整理成自己的知识库。",
+    "action": "在备忘录写下今天学到的一个关键词。",
+    "source": "Tara 岁岁"
+  },
+  {
+    "id": "tara-portfolio",
+    "name": "准备保研作品集",
+    "cat": "做点小事",
+    "desc": "借助 AI 梳理选题、项目经历与排版，让作品集更清楚地呈现自己。",
+    "action": "写下一个最想放进作品集的项目名。",
+    "source": "Tara 芝士小樱"
+  },
+  {
+    "id": "tara-subtitles",
+    "name": "提取在线视频字幕",
+    "cat": "做点小事",
+    "desc": "借助讯飞听见或视频文稿助手，把视频里的表达整理成文字。",
+    "action": "复制一条想提取字幕的视频链接。",
+    "source": "Tara 词快"
+  },
+  {
+    "id": "tara-solo-trip",
+    "name": "solo trip怎么高性价比规划路线",
+    "cat": "找点好玩",
+    "desc": "先看机票和酒店预算，再串起想去的地点，给独自旅行留点随性。",
+    "action": "在备忘录写下想去的城市和预算上限。",
+    "source": "Tara Sylvie"
+  },
+  {
+    "id": "tara-meet-people",
+    "name": "如何扩大社交圈子",
+    "cat": "和人靠近",
+    "desc": "逛逛 Tara 发现页，从别人的技能和经历里找到新的连接。",
+    "action": "写下一个想放进 Tara 主页的个人技能。",
+    "source": "Tara 稀里糊兔兔"
+  },
+  {
+    "id": "tara-resume",
+    "name": "怎么快速改简历",
+    "cat": "做点小事",
+    "desc": "试试 Leaf Resume，给已有简历找到一个可以改进的小地方。",
+    "action": "打开简历，圈出一句最想改的经历描述。",
+    "source": "Tara 芝士奶盖猪"
+  },
+  {
+    "id": "tara-tomato-eggs",
+    "name": "炒出最好吃的番茄炒蛋",
+    "cat": "照顾自己",
+    "desc": "鸡蛋嫩炒先盛出，番茄炒出汁后再混合，留住一口鲜嫩。",
+    "action": "在购物清单写下“番茄、鸡蛋”。",
+    "source": "Tara Freya"
+  },
+  {
+    "id": "tara-balcony",
+    "name": "在阳台种花的正确打开方式",
+    "cat": "照顾自己",
+    "desc": "从好养的花草入手，先了解阳台光照，再安排土壤和浇水。",
+    "action": "看一眼阳台，记下此刻有没有直射阳光。",
+    "source": "Tara 白术"
+  },
+  {
+    "id": "tara-werewolf",
+    "name": "狼人杀怎么玩能赢",
+    "cat": "找点好玩",
+    "desc": "先讲推理理由、稳住表达，再用共享信息和队友配合。",
+    "action": "写下一句“我怀疑 TA，因为……”。",
+    "source": "Tara 栖栖"
+  },
+  {
+    "id": "tara-small-talk",
+    "name": "如何轻松跟人闲聊",
+    "cat": "和人靠近",
+    "desc": "从对方最近的动态问起，用好奇与真诚欣赏接住聊天。",
+    "action": "给朋友的一条新动态回一句真诚的提问。",
+    "source": "Tara Mira"
+  },
+  {
+    "id": "tara-campus-dating",
+    "name": "大学如何脱单",
+    "cat": "和人靠近",
+    "desc": "多去操场、健身房或图书馆，让相遇从共同的日常开始。",
+    "action": "写下今天愿意去走走的一个校园地点。",
+    "source": "Tara 今天吃什么"
+  },
+  {
+    "id": "tara-visa",
+    "name": "第一次出国办签证的注意事项",
+    "cat": "做点小事",
+    "desc": "先列清所需材料，再按目的地官方要求逐项核对。",
+    "action": "在备忘录建一条“目的地签证材料”清单。",
+    "source": "Tara youyuu"
+  },
+  {
+    "id": "tara-first-internship",
+    "name": "0经验找第一份实习",
+    "cat": "做点小事",
+    "desc": "从第一份简历和自我介绍开始，把经历讲得具体、清楚、真诚。",
+    "action": "写下最近一次实践里自己做成的一件事。",
+    "source": "Tara is涵"
+  },
+  {
+    "id": "tara-sleep",
+    "name": "戒掉熬夜，早睡早起",
+    "cat": "照顾自己",
+    "desc": "用规律的起床时间带动睡前节奏，也给偶尔睡不着的自己留点宽容。",
+    "action": "给明早设一个起床提醒。",
+    "source": "Tara faye"
+  },
+  {
+    "id": "tara-tarot",
+    "name": "塔罗入门方法",
+    "cat": "找点好玩",
+    "desc": "从随牌小册子读起，慢慢熟悉牌面与自己的联想。",
+    "action": "写下看到一张塔罗牌时的第一个联想。",
+    "source": "Tara 林"
+  }
+]

@@ -2,11 +2,50 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
+const { createHash } = require('node:crypto');
 const root = path.resolve(__dirname, '..');
-const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+const source = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+const manifest = JSON.parse(fs.readFileSync(path.join(__dirname, 'materials.json'),'utf8'));
+const release = require('./release-artwork.json');
+const scenes = require('./scenes.json');
+const skills = require('./skill-catalog.json');
+const textOnly=process.argv.includes('--text-only');
+const entries = [...manifest.teamFolder.filter(entry=>entry.role==='sticker'), ...manifest.addOns, ...release.stickers];
+const pairs = Object.fromEntries(entries.flatMap(entry=>Object.entries(entry.pairs).map(
+  ([skill, text])=>[entry.id+'/'+skill, text]
+)));
+const compatibleCopy={idea:'tara-knowledge',hello:'tara-small-talk'};
+for(const entry of entries){
+  for(const [legacy,formal] of Object.entries(compatibleCopy)){
+    if(!entry.pairs[legacy])continue;
+    const oldKey=entry.id+'/'+legacy,nextKey=entry.id+'/'+formal;
+    pairs[nextKey]=entry.pairs[legacy];
+    if(scenes[oldKey]&&!scenes[nextKey])scenes[nextKey]=scenes[oldKey];
+  }
+}
+if (/data:image\/[^;]+;base64,[A-Za-z0-9+/]{32}/.test(source)) {
+  throw new Error('Artwork must come through the build manifest');
+}
+function inline(file){
+  const bytes=fs.readFileSync(path.join(root,'assets/original',file));
+  if(createHash('sha256').update(bytes).digest('hex')!==release.sha256[file])throw Error('Unreviewed asset '+file);
+  return 'data:image/webp;base64,'+bytes.toString('base64');
+}
+const artwork=textOnly?null:{
+  stickers:release.stickers.map(({file,pairs,...item})=>({...item,src:inline(file)})),
+  props:Object.fromEntries(Object.entries(release.props).map(([id,file])=>[id,inline(file)]))
+};
+let html=source;
+for(const [name, data] of Object.entries({FORMAL_SKILLS:skills,ACTION_PAIRS:pairs,SCENES:scenes,RELEASE_ARTWORK:artwork})){
+  const marker='const '+name+' = null;';
+  if(html.split(marker).length!==2)throw Error('Expected one '+name+' build marker');
+  html=html.replace(marker,()=> 'const '+name+' = '+JSON.stringify(data).replace(/</g,'\\u003c')+';');
+}
+if(textOnly)html=html.replace('<title>Tara · 分享候选 03</title>','<title>Tara · 轻量候选 03</title>');
 for (const [i, script] of [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].entries()) {
   new vm.Script(script[1], { filename: `inline-${i}.js` });
 }
-fs.mkdirSync(path.join(root, 'dist'), { recursive: true });
-fs.writeFileSync(path.join(root, 'dist', 'index.html'), html);
-console.log('Standalone HTML verified and copied to dist/index.html');
+const folder=path.join(root,textOnly?'outputs/text-only':'dist');
+fs.mkdirSync(folder, { recursive: true });
+fs.writeFileSync(path.join(folder,'index.html'),html);
+console.log('Standalone HTML verified and written to '+folder);
